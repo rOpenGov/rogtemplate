@@ -54,6 +54,8 @@
 ^\.claude$
 ^\.gitattributes$
 ^AGENTS\.md$
+^[.]agents($|/)
+^skills-lock[.]json$
 ^dev$
 ^vignettes/precompute-quarto\.qmd\.orig$
 ^vignettes/*_files$
