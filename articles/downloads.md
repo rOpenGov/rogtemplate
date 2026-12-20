@@ -1,6 +1,6 @@
 # Downloads of rOpenGov packages
 
-*Updated: 14 Dec 2026*
+*Updated: 20 Dec 2026*
 
 ## On CRAN
 
