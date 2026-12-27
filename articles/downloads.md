@@ -6,6 +6,10 @@
 
 Downloads of [rOpenGov](https://ropengov.org/) packages from CRAN.
 
+GitHub was unavailable during this update. The list includes only
+packages that mention rOpenGov in their CRAN metadata and may be
+incomplete.
+
 ### Monthly downloads
 
 ![Stacked bar chart of monthly CRAN downloads of rOpenGov packages.
