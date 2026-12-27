@@ -17,10 +17,9 @@ This function is called for its side effects and returns
 
 ## Details
 
-This function also adds the package website URL
-(`https://ropengov.github.io/pkgname/`) and repository URL
-(`https://github.com/rOpenGov/pkgname`) to `_pkgdown.yml` and
-DESCRIPTION if they are not already present.
+This function preserves the site URL in `_pkgdown.yml` and the issue
+tracker in DESCRIPTION. It adds the site and repository URLs to
+DESCRIPTION if missing.
 
 ## See also
 

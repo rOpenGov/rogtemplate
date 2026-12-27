@@ -48,6 +48,7 @@ rog_logo(
 
   Whether to overwrite the current logo. If `FALSE` and `filename`
   already exists, save the new logo to a temporary file instead.
+  Replacing the default PNG also removes the old `man/figures/logo.svg`.
 
 - favicons:
 
@@ -82,7 +83,7 @@ Package asset helpers:
 tmp <- tempfile(fileext = ".png")
 rog_logo("test a package", tmp, overwrite = FALSE, favicons = FALSE)
 #> ✔ Loaded the "B612 Mono" font.
-#> ✔ Created logo at /tmp/RtmpP9xYfV/file20a35ed9b466.png.
+#> ✔ Created logo at /tmp/RtmpvqQ3Vu/file1f5e14cffcb2.png.
 
 # Display the logo.
 logo <- magick::image_read(tmp)

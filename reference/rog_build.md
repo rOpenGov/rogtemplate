@@ -25,6 +25,8 @@ rog_build(pkg = ".", ...)
 
   :   Whether to overwrite the current logo. If `FALSE` and `filename`
       already exists, save the new logo to a temporary file instead.
+      Replacing the default PNG also removes the old
+      `man/figures/logo.svg`.
 
   `favicons`
 
