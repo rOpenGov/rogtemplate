@@ -47,8 +47,8 @@ Suggests:
     withr
 VignetteBuilder: 
     knitr
-Config/Needs/website: cranlogs, tidyverse, httr2, jsonlite, lubridate, reactable,
-    pkgsearch, htmltools, diffviewer, dplyr, leaflet
+Config/Needs/website: cranlogs, tidyverse, httr2, jsonlite, lubridate,
+    reactable, pkgsearch, htmltools, diffviewer, dplyr, leaflet
 Config/roxygen2/markdown: TRUE
 Config/roxygen2/version: 8.1.2
 Config/testthat/edition: 3
