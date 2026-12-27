@@ -83,7 +83,7 @@ Package asset helpers:
 tmp <- tempfile(fileext = ".png")
 rog_logo("test a package", tmp, overwrite = FALSE, favicons = FALSE)
 #> ✔ Loaded the "B612 Mono" font.
-#> ✔ Created logo at /tmp/RtmpvqQ3Vu/file1f5e14cffcb2.png.
+#> ✔ Created logo at /tmp/RtmpZ6yRJE/file1f5a6ee5fd2d.png.
 
 # Display the logo.
 logo <- magick::image_read(tmp)
