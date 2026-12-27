@@ -28,7 +28,8 @@ from DESCRIPTION.}
 \item{p_size}{font size for package name}
 
 \item{overwrite}{Whether to overwrite the current logo. If \code{FALSE} and
-\code{filename} already exists, save the new logo to a temporary file instead.}
+\code{filename} already exists, save the new logo to a temporary file instead.
+Replacing the default PNG also removes the old \code{man/figures/logo.svg}.}
 
 \item{favicons}{Whether to create favicons with \CRANpkg{pkgdown}'s
 \code{\link[pkgdown:build_favicons]{pkgdown::build_favicons()}} when \code{filename} is \code{"man/figures/logo.png"}.}

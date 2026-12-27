@@ -70,6 +70,42 @@ test_that("rog_add_template_pkgdown() preserves unrelated site settings", {
   expect_false(file.exists(file.path("pkgdown", "_pkgdown.yml")))
 })
 
+test_that("empty and comment-only site files accept the template", {
+  pkg <- local_test_package()
+  usethis::local_project(pkg, force = TRUE)
+  for (contents in c("", "# Site settings")) {
+    writeLines(contents, "_pkgdown.yml")
+    rog_add_template_pkgdown()
+    config <- yaml::read_yaml("_pkgdown.yml")
+    expect_equal(config$template$package, "rogtemplate")
+  }
+})
+
+test_that("custom site and issue tracker URLs survive repeated setup", {
+  pkg <- local_test_package()
+  usethis::local_project(pkg, force = TRUE)
+  site <- "https://example.org/docs/"
+  issues <- "https://example.org/issues"
+  desc::desc_set(BugReports = issues)
+  yaml::write_yaml(list(url = site), "_pkgdown.yml")
+
+  rog_add_template_pkgdown()
+  rog_add_template_pkgdown()
+
+  expect_equal(yaml::read_yaml("_pkgdown.yml")$url, site)
+  expect_equal(unname(desc::desc_get("BugReports")), issues)
+  expect_equal(sum(desc::desc_get_urls() == site), 1)
+})
+
+test_that("invalid site settings leave DESCRIPTION intact", {
+  pkg <- local_test_package()
+  usethis::local_project(pkg, force = TRUE)
+  before <- readLines("DESCRIPTION")
+  writeLines("- invalid", "_pkgdown.yml")
+  expect_error(rog_add_template_pkgdown(), class = "rlang_error")
+  expect_equal(readLines("DESCRIPTION"), before)
+})
+
 test_that("rog_add_template_pkgdown() updates a nested pkgdown config", {
   pkg <- local_test_package("samplepkg")
   withr::local_dir(pkg)

@@ -9,6 +9,7 @@
 #'   from DESCRIPTION.
 #' @param overwrite Whether to overwrite the current logo. If `FALSE` and
 #'   `filename` already exists, save the new logo to a temporary file instead.
+#'   Replacing the default PNG also removes the old `man/figures/logo.svg`.
 #' @param favicons Whether to create favicons with \CRANpkg{pkgdown}'s
 #'   [pkgdown::build_favicons()] when `filename` is `"man/figures/logo.png"`.
 #' @inherit rog_actions_pkgdown_branch return
@@ -51,17 +52,6 @@ rog_logo <- function(
 
   family <- rog_load_font()
 
-  # Remove old PNG and SVG logos before creating a new one.
-  if (isTRUE(overwrite)) {
-    oldlogo <- file.path("man", "figures", "logo.png")
-    if (file.exists(oldlogo)) {
-      file.remove(oldlogo)
-    }
-
-    oldlogo <- file.path("man", "figures", "logo.svg")
-    if (file.exists(oldlogo)) file.remove(oldlogo)
-  }
-
   if (isFALSE(overwrite) && file.exists(filename)) {
     filename <- tempfile(fileext = ".png")
     cli::cli_inform(c(
@@ -91,6 +81,12 @@ rog_logo <- function(
     ggplot2::theme_void()
 
   # Create the hex logo.
+  output <- filename
+  if (isTRUE(overwrite)) {
+    ext <- paste0(".", tools::file_ext(filename))
+    output <- tempfile(tmpdir = enddir, fileext = ext)
+    on.exit(unlink(output), add = TRUE)
+  }
   suppressWarnings(hexSticker::sticker(
     p,
     package = pkgname,
@@ -104,8 +100,18 @@ rog_logo <- function(
     p_y = p_y,
     p_size = p_size,
     p_color = "#ffffff",
-    filename = filename
+    filename = output
   ))
+
+  if (isTRUE(overwrite)) {
+    if (!file.rename(output, filename)) {
+      cli::cli_abort("Could not replace {.file {filename}}.")
+    }
+    svg <- file.path("man", "figures", "logo.svg")
+    if (filename == "man/figures/logo.png" && file.exists(svg)) {
+      file.remove(svg)
+    }
+  }
 
   cli::cli_inform(c(
     "v" = "Created logo at {.file {filename}}."

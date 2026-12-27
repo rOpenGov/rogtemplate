@@ -17,10 +17,9 @@ configuration file exists, create one at \verb{pkgdown/_pkgdown.yml}. Also add t
 corresponding paths to \code{.Rbuildignore}.
 }
 \details{
-This function also adds the package website URL
-(\verb{https://ropengov.github.io/pkgname/}) and repository URL
-(\verb{https://github.com/rOpenGov/pkgname}) to \verb{_pkgdown.yml} and DESCRIPTION if
-they are not already present.
+This function preserves the site URL in \verb{_pkgdown.yml} and the issue tracker
+in DESCRIPTION. It adds the site and repository URLs to DESCRIPTION if
+missing.
 }
 \examples{
 \dontrun{

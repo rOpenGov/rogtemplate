@@ -14,7 +14,8 @@ rog_build(pkg = ".", ...)
   Arguments passed on to \code{\link{rog_logo}}, \code{\link[pkgdown:build_site]{pkgdown::build_site}}
   \describe{
     \item{\code{overwrite}}{Whether to overwrite the current logo. If \code{FALSE} and
-\code{filename} already exists, save the new logo to a temporary file instead.}
+\code{filename} already exists, save the new logo to a temporary file instead.
+Replacing the default PNG also removes the old \code{man/figures/logo.svg}.}
     \item{\code{favicons}}{Whether to create favicons with \CRANpkg{pkgdown}'s
 \code{\link[pkgdown:build_favicons]{pkgdown::build_favicons()}} when \code{filename} is \code{"man/figures/logo.png"}.}
     \item{\code{p_x}}{x position for package name}

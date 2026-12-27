@@ -4,10 +4,9 @@
 #' configuration file exists, create one at `pkgdown/_pkgdown.yml`. Also add the
 #' corresponding paths to `.Rbuildignore`.
 #'
-#' This function also adds the package website URL
-#' (`https://ropengov.github.io/pkgname/`) and repository URL
-#' (`https://github.com/rOpenGov/pkgname`) to `_pkgdown.yml` and DESCRIPTION if
-#' they are not already present.
+#' This function preserves the site URL in `_pkgdown.yml` and the issue tracker
+#' in DESCRIPTION. It adds the site and repository URLs to DESCRIPTION if
+#' missing.
 #'
 #' @inherit rog_actions_pkgdown_branch return
 #' @seealso The \CRANpkg{pkgdown} vignettes
@@ -27,6 +26,21 @@ rog_add_template_pkgdown <- function() {
 
   pkgurl <- paste0("https://ropengov.github.io/", pkgname, "/")
   repo <- paste0("https://github.com/rOpenGov/", pkgname)
+
+  path <- "_pkgdown.yml"
+  if (!file.exists(path)) {
+    path <- file.path("pkgdown", "_pkgdown.yml")
+  }
+  config <- if (file.exists(path)) yaml::read_yaml(path)
+  if (is.null(config)) {
+    config <- list()
+  }
+  if (!is.list(config) || (length(config) && is.null(names(config)))) {
+    cli::cli_abort("{.file {path}} must contain a YAML mapping.")
+  }
+  if (!is.null(config$url)) {
+    pkgurl <- config$url
+  }
 
   # Prepare DESCRIPTION for automatic links in pkgdown.
   desc_path <- file.path(normalizePath("."), "DESCRIPTION")
@@ -48,7 +62,9 @@ rog_add_template_pkgdown <- function() {
 
   pkg$set_urls(urls)
 
-  pkg$set("BugReports", issues)
+  if (!pkg$has_fields("BugReports")) {
+    pkg$set("BugReports", issues)
+  }
   pkg$set("X-schema.org-isPartOf", "https://ropengov.org/")
 
   # Ensure that Schema.org keywords include rOpenGov.
@@ -59,13 +75,9 @@ rog_add_template_pkgdown <- function() {
   key <- paste(key, collapse = ", ")
   pkg$set("X-schema.org-keywords", key)
 
-  pkg$write(desc_path)
-
-  usethis::use_tidy_description()
-
   # Define the pkgdown template configuration.
   template <- list(
-    url = paste0("https://ropengov.github.io/", pkgname, "/"),
+    url = pkgurl,
     template = list(
       bootstrap = 5,
       package = "rogtemplate",
@@ -77,42 +89,13 @@ rog_add_template_pkgdown <- function() {
     )
   )
 
-  # Prefer `_pkgdown.yml` in the project root, then fall back to
-  # `pkgdown/_pkgdown.yml`.
-
-  file_exist <- FALSE
-  path <- "_pkgdown.yml"
-
-  if (file.exists(path)) {
-    file_exist <- TRUE
-  }
-
-  if (!file_exist) {
-    path <- file.path("pkgdown", "_pkgdown.yml")
-    if (file.exists(path)) file_exist <- TRUE
-  }
-
-  if (file_exist) {
-    newfile <- yaml::read_yaml(path)
-    newfile <- modifyList(newfile, template, keep.null = FALSE)
-    newfile$template$path <- NULL
-
-    params <- newfile$template$params
-    if (
-      length(params) == 0 ||
-        (length(params) == 1 && "bootswatch" %in% names(params))
-    ) {
-      newfile <- modifyList(
-        newfile,
-        list(template = list(params = NULL)),
-        keep.null = FALSE
-      )
-    }
-  } else {
-    template_blank <- template
-    template_blank$template$path <- NULL
-    template_blank$template$params <- NULL
-    newfile <- template_blank
+  newfile <- modifyList(config, template, keep.null = FALSE)
+  params <- newfile$template$params
+  if (
+    length(params) == 0 ||
+      (length(params) == 1 && "bootswatch" %in% names(params))
+  ) {
+    newfile$template$params <- NULL
   }
 
   dir <- dirname(path)
@@ -122,6 +105,8 @@ rog_add_template_pkgdown <- function() {
   }
 
   yaml::write_yaml(newfile, file = path)
+  pkg$write(desc_path)
+  usethis::use_tidy_description()
 
   usethis::use_build_ignore("pkgdown")
   usethis::use_build_ignore("_pkgdown.yml")

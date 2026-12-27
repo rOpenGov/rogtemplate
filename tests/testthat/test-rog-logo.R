@@ -77,6 +77,29 @@ test_that("rog_logo() replaces old logo assets", {
   expect_false(file.exists(svg_path))
 })
 
+test_that("previews and failed renders preserve package logos", {
+  withr::local_dir(withr::local_tempdir())
+  dir.create("man/figures", recursive = TRUE)
+  logos <- c("man/figures/logo.png", "man/figures/logo.svg")
+  for (path in logos) {
+    writeLines("original", path)
+  }
+
+  rog_logo("demo", "preview.png", overwrite = TRUE, favicons = FALSE)
+  expect_gt(file.size("preview.png"), 0)
+  expect_equal(lapply(logos, readLines), list("original", "original"))
+
+  expect_error(
+    rog_logo(
+      "demo",
+      p_size = stop("render failed", call. = FALSE),
+      overwrite = TRUE
+    ),
+    class = "simpleError"
+  )
+  expect_equal(lapply(logos, readLines), list("original", "original"))
+})
+
 test_that("rog_logo() builds state$favicons for the default logo", {
   state <- new.env(parent = emptyenv())
   pkg <- withr::local_tempdir()
