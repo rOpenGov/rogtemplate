@@ -6,6 +6,21 @@ template:
     twitter:
       site: '@rOpenGov'
 
+navbar:
+  structure:
+    left: [intro, reference, articles, news]
+    right: [search, packages, github, lightswitch]
+  components:
+    packages:
+      text: "Packages"
+      menu:
+      - text: "eurostat"
+        href: https://ropengov.github.io/eurostat/
+      - text: "giscoR"
+        href: https://ropengov.github.io/giscoR/
+      - text: "pxweb"
+        href: https://ropengov.github.io/pxweb/
+
 reference:
 - title: Site setup helpers
   desc: >
@@ -31,21 +46,6 @@ reference:
   desc: Package overview, authors and project links.
 - contents:
   - rogtemplate-package
-
-navbar:
-  structure:
-    left: [intro, reference, articles, news]
-    right: [search, packages, github, lightswitch]
-  components:
-    packages:
-      text: "Packages"
-      menu:
-      - text: "eurostat"
-        href: https://ropengov.github.io/eurostat/
-      - text: "giscoR"
-        href: https://ropengov.github.io/giscoR/
-      - text: "pxweb"
-        href: https://ropengov.github.io/pxweb/
 
 articles:
 - title: Dashboards

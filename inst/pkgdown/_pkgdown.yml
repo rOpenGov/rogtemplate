@@ -1,7 +1,3 @@
-navbar:
-  type: dark
-  bg: dark
-
 template:
   bootstrap: 5
   theme: tango
@@ -118,6 +114,17 @@ template:
             code-color: $brand-code
             code-color-dark: $brand-code_dark
 
+navbar:
+  type: dark
+  bg: dark
+
+home:
+  links:
+  - text: >
+      Part of<span class="mini_logo ms-2">r<img src="rog_logo.svg" height="20"
+      alt="rOpenGov logo" class="round-logo">penGov</span>
+    href: https://ropengov.org/
+
 footer:
   structure:
     left:
@@ -130,10 +137,3 @@ footer:
       src="https://ropengov.github.io/rogtemplate/logo2020_white_orange.svg"
       height="20" class="d-inline-block mx-1 rog-logo" alt="rOpenGov R package
       for open government data analytics"></a>
-
-home:
-  links:
-  - text: >
-      Part of<span class="mini_logo ms-2">r<img src="rog_logo.svg" height="20"
-      alt="rOpenGov logo" class="round-logo">penGov</span>
-    href: https://ropengov.org/
