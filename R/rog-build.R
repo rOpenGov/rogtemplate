@@ -12,8 +12,8 @@
 #' @seealso [rog_logo()] for logo and favicon options, and
 #'   \CRANpkg{pkgdown}'s [pkgdown::build_site()] for site build options.
 #' @family site
-#' @export
 #' @encoding UTF-8
+#' @export
 rog_build <- function(pkg = ".", ...) {
   usethis::local_project(pkg, force = TRUE)
   dots <- list(...)

@@ -12,8 +12,9 @@
 #' @family palettes
 #' @name rog_pals
 #' @rdname rog_pals
-#' @export
 #' @encoding UTF-8
+#' @export
+#'
 #' @examplesIf requireNamespace("scales", quietly = TRUE)
 #' scales::show_col(rog_orange_pal(9))
 #'
@@ -38,8 +39,8 @@ rog_orange_pal <- function(n = 4, alpha = 0.9, rev = FALSE) {
 }
 
 #' @rdname rog_pals
-#' @export
 #' @encoding UTF-8
+#' @export
 rog_dark_pal <- function(n = 4, alpha = 0.9, rev = FALSE) {
   cols <- c("#343a40", "#e8ebed")
   ramp <- colorRampPalette(cols)
@@ -56,8 +57,8 @@ rog_dark_pal <- function(n = 4, alpha = 0.9, rev = FALSE) {
 }
 
 #' @rdname rog_pals
-#' @export
 #' @encoding UTF-8
+#' @export
 rog_gradient_pal <- function(n = 4, alpha = 0.9, rev = FALSE) {
   cols <- c("#343a40", "#9A5020", "#CD5B10", "#ff6600")
   ramp <- colorRampPalette(cols)
@@ -74,8 +75,8 @@ rog_gradient_pal <- function(n = 4, alpha = 0.9, rev = FALSE) {
 }
 
 #' @rdname rog_pals
-#' @export
 #' @encoding UTF-8
+#' @export
 rog_qualitative_pal <- function(n = 6, alpha = 0.9, rev = FALSE) {
   color <- "#ff6600"
 

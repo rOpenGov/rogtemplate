@@ -14,8 +14,9 @@
 #'   `vignette("linking", package = "pkgdown")`. See also
 #'   \CRANpkg{usethis}'s [usethis::use_tidy_description()].
 #' @family site
-#' @export
 #' @encoding UTF-8
+#' @export
+#'
 #' @examples
 #' \dontrun{
 #' rog_add_template_pkgdown()

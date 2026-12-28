@@ -12,8 +12,9 @@
 #'   the README changed. Otherwise, it returns [`NULL`][base::NULL] invisibly.
 #' @seealso \CRANpkg{usethis}'s [usethis::use_badge()].
 #' @family assets
-#' @export
 #' @encoding UTF-8
+#' @export
+#'
 #' @examples
 #' rog_badge_ropengov(install = FALSE)
 rog_badge_ropengov <- function(install = TRUE) {

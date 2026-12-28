@@ -10,8 +10,8 @@
 #' @seealso \CRANpkg{usethis}'s [usethis::use_github_action()] for creating
 #'   workflows from other templates.
 #' @family site
-#' @export
 #' @encoding UTF-8
+#' @export
 rog_actions_pkgdown_branch <- function(pkg = ".", overwrite = TRUE) {
   usethis::local_project(pkg, force = TRUE)
 

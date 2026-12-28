@@ -18,8 +18,9 @@
 #'   \CRANpkg{usethis}'s [usethis::use_logo()] and \CRANpkg{pkgdown}'s
 #'   [pkgdown::build_favicons()].
 #' @family assets
-#' @export
 #' @encoding UTF-8
+#' @export
+#'
 #' @examples
 #' tmp <- tempfile(fileext = ".png")
 #' rog_logo("test a package", tmp, overwrite = FALSE, favicons = FALSE)
@@ -155,8 +156,9 @@ package_name <- function() {
 #'   and \CRANpkg{showtext}'s [showtext::showtext_auto()] for rendering them
 #'   in plots.
 #' @family assets
-#' @export
 #' @encoding UTF-8
+#' @export
+#'
 #' @examples
 #' rog_load_font()
 rog_load_font <- function() {
