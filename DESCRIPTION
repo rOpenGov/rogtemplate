@@ -54,5 +54,5 @@ Config/roxygen2/version: 8.1.2
 Config/testthat/edition: 3
 Encoding: UTF-8
 X-schema.org-isPartOf: https://ropengov.org/
-X-schema.org-keywords: github-actions, pkgdown, pkgdown-template, r, r-package,
-    ropengov, rstats
+X-schema.org-keywords: github-actions, pkgdown, pkgdown-template, r,
+    r-package, ropengov, rstats
