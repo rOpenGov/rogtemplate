@@ -370,7 +370,7 @@
   },
   "isPartOf": "https://ropengov.org/",
   "keywords": ["github-actions", "pkgdown", "pkgdown-template", "r", "r-package", "ropengov", "rstats"],
-  "fileSize": "972.668KB",
+  "fileSize": "977.437KB",
   "releaseNotes": "https://github.com/rOpenGov/rogtemplate/blob/main/NEWS.md",
   "readme": "https://github.com/rOpenGov/rogtemplate/blob/main/README.md",
   "contIntegration": "https://github.com/rOpenGov/rogtemplate/actions",
