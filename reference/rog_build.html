@@ -28,7 +28,7 @@
     <li><hr class="dropdown-divider"></li>
     <li><h6 class="dropdown-header" data-toc-skip>Menu bar</h6></li>
     <li><a class="dropdown-item" href="../articles/menu/ggplot2.html">ggplot2 example</a></li>
-    <li><a class="dropdown-item" href="../articles/menu/highlight.html">Testing syntax highlighter</a></li>
+    <li><a class="dropdown-item" href="../articles/menu/highlight.html">Testing syntax highlighting</a></li>
     <li><hr class="dropdown-divider"></li>
     <li><h6 class="dropdown-header" data-toc-skip>Quarto</h6></li>
     <li><a class="dropdown-item" href="../articles/test-quarto.html">Quarto vignettes</a></li>
@@ -82,7 +82,11 @@
 
 
 <dt id="arg--">...<a class="anchor" aria-label="anchor" href="#arg--"></a></dt>
-<dd><p>Arguments passed on to <code><a href="rog_logo.html">rog_logo</a></code>, <code><a href="https://pkgdown.r-lib.org/reference/build_site.html" class="external-link">pkgdown::build_site</a></code></p><dl><dt><code>overwrite</code></dt>
+<dd><p>Arguments passed on to <code><a href="rog_logo.html">rog_logo</a></code>, <code><a href="https://pkgdown.r-lib.org/reference/build_site.html" class="external-link">pkgdown::build_site</a></code></p><dl><dt><code>pkgname</code></dt>
+<dd><p>Name of the package. If not supplied, the name is detected
+from DESCRIPTION.</p></dd>
+
+    <dt><code>overwrite</code></dt>
 <dd><p>Whether to overwrite the current logo. If <code>FALSE</code> and
 <code>filename</code> already exists, save the new logo to a temporary file instead.
 Replacing the default PNG also removes the old <code>man/figures/logo.svg</code>.</p></dd>
@@ -99,6 +103,9 @@ Replacing the default PNG also removes the old <code>man/figures/logo.svg</code>
 
     <dt><code>p_size</code></dt>
 <dd><p>font size for package name</p></dd>
+
+    <dt><code>filename</code></dt>
+<dd><p>filename to save sticker</p></dd>
 
     <dt><code>examples</code></dt>
 <dd><p>Run examples?</p></dd>
@@ -127,7 +134,9 @@ so it is available for vignettes.</p></dd>
     </div>
     <div class="section level2">
     <h2 id="details">Details<a class="anchor" aria-label="anchor" href="#details"></a></h2>
-    <p>This function also calls <code><a href="rog_add_template_pkgdown.html">rog_add_template_pkgdown()</a></code> and <code><a href="rog_logo.html">rog_logo()</a></code>.</p>
+    <p>Before building the site, this function calls <code><a href="rog_logo.html">rog_logo()</a></code> to create a logo
+and <code><a href="rog_add_template_pkgdown.html">rog_add_template_pkgdown()</a></code> to update the site configuration and
+package metadata. It also updates <code>.Rbuildignore</code>.</p>
     </div>
     <div class="section level2">
     <h2 id="see-also">See also<a class="anchor" aria-label="anchor" href="#see-also"></a></h2>

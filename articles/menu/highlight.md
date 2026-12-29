@@ -1,4 +1,4 @@
-# Testing syntax highlighter
+# Testing syntax highlighting
 
 Test how **pkgdown** highlights **R** code:
 

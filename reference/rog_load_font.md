@@ -1,7 +1,9 @@
 # Load the rogtemplate font
 
-Load the current rOpenGov font, [B612
-Mono](https://fonts.google.com/specimen/B612+Mono).
+Register [B612 Mono](https://fonts.google.com/specimen/B612+Mono) and
+enable automatic text rendering with
+[`showtext::showtext_auto()`](https://rdrr.io/pkg/showtext/man/showtext_auto.html)
+for subsequent plots.
 
 ## Usage
 

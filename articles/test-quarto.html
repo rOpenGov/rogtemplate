@@ -56,7 +56,7 @@
     <li><hr class="dropdown-divider"></li>
     <li><h6 class="dropdown-header" data-toc-skip>Menu bar</h6></li>
     <li><a class="dropdown-item" href="../articles/menu/ggplot2.html">ggplot2 example</a></li>
-    <li><a class="dropdown-item" href="../articles/menu/highlight.html">Testing syntax highlighter</a></li>
+    <li><a class="dropdown-item" href="../articles/menu/highlight.html">Testing syntax highlighting</a></li>
     <li><hr class="dropdown-divider"></li>
     <li><h6 class="dropdown-header" data-toc-skip>Quarto</h6></li>
     <li><a class="dropdown-item" href="../articles/test-quarto.html">Quarto vignettes</a></li>
@@ -121,10 +121,8 @@
 <p>The <code>setup-r-dependencies</code> action will <a href="https://github.com/r-lib/actions/tree/v2-branch/setup-r-dependencies#usage" class="external-link">automatically</a> install <strong>Quarto</strong> in <strong>GitHub Actions</strong> if a <code>.qmd</code> file is present in your repository (see the <code>install-quarto</code> parameter for more details).</p>
 </section></section><section class="level2"><h2 id="limitations">Limitations<a class="anchor" aria-label="anchor" href="#limitations"></a>
 </h2>
-<!-- FIXME: This section says callouts are unsupported, but the to-do list
-marks them as complete. Clarify the supported callout types and conditions. -->
 <ul>
-<li><p>Callouts are not currently supported (<a href="https://github.com/quarto-dev/quarto-cli/issues/9963" class="external-link uri">https://github.com/quarto-dev/quarto-cli/issues/9963</a>).</p></li>
+<li><p>This vignette does not test callout rendering. See the related issue (<a href="https://github.com/quarto-dev/quarto-cli/issues/9963" class="external-link uri">https://github.com/quarto-dev/quarto-cli/issues/9963</a>).</p></li>
 <li><p><strong>pkgdown</strong> assumes that you are using <a href="https://quarto-dev.github.io/quarto-r/articles/hello.html" class="external-link"><strong>Quarto</strong> vignette style</a>, or more generally an HTML format with <a href="https://quarto.org/docs/output-formats/html-basics.html#minimal-html" class="external-link"><code>minimal: true</code></a>. Specifically, only HTML vignettes are currently supported.</p></li>
 <li><p>You cannot customize <strong>Mermaid</strong> styles with <strong>Quarto</strong> <strong>Mermaid</strong> themes. If you want to change the colors, provide your own custom CSS as shown in the <a href="https://quarto.org/docs/authoring/diagrams.html#customizing-mermaid" class="external-link"><strong>Quarto</strong> documentation</a>.</p></li>
 <li><p><strong>pkgdown</strong> passes the <code>lang</code> setting on to <strong>Quarto</strong>, but their available languages do not match perfectly. See <a href="https://quarto.org/docs/authoring/language.html" class="external-link uri">https://quarto.org/docs/authoring/language.html</a> to learn how to supply your own translations.</p></li>
@@ -188,7 +186,7 @@ Figure 1: Cute puppies
 </h3>
 <p><span id="eq-black-scholes"><span class="math display">
 \frac{\partial \mathrm C}{ \partial \mathrm t } + \frac{1}{2}\sigma^{2} \mathrm S^{2}
-\frac{\partial^{2} \mathrm C}{\partial \mathrm C^2}
+\frac{\partial^{2} \mathrm C}{\partial \mathrm S^2}
   + \mathrm r \mathrm S \frac{\partial \mathrm C}{\partial \mathrm S}\ =
   \mathrm r \mathrm C
 \tag{1}</span></span></p>
@@ -207,7 +205,7 @@ Figure 1: Cute puppies
 <li><label><input type="checkbox" checked>Equations</label></li>
 <li><label><input type="checkbox" checked>Cross-references</label></li>
 <li><label><input type="checkbox" checked>Footnotes</label></li>
-<li><label><input type="checkbox" checked>Callouts</label></li>
+<li><label><input type="checkbox">Verify callout rendering in <strong>pkgdown</strong></label></li>
 </ul></section><script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);

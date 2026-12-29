@@ -21,6 +21,11 @@ rog_build(pkg = ".", ...)
   [`rog_logo`](https://ropengov.github.io/rogtemplate/reference/rog_logo.md),
   [`pkgdown::build_site`](https://pkgdown.r-lib.org/reference/build_site.html)
 
+  `pkgname`
+
+  :   Name of the package. If not supplied, the name is detected from
+      DESCRIPTION.
+
   `overwrite`
 
   :   Whether to overwrite the current logo. If `FALSE` and `filename`
@@ -46,6 +51,10 @@ rog_build(pkg = ".", ...)
   `p_size`
 
   :   font size for package name
+
+  `filename`
+
+  :   filename to save sticker
 
   `examples`
 
@@ -74,10 +83,12 @@ This function is called for its side effects and returns
 
 ## Details
 
-This function also calls
+Before building the site, this function calls
+[`rog_logo()`](https://ropengov.github.io/rogtemplate/reference/rog_logo.md)
+to create a logo and
 [`rog_add_template_pkgdown()`](https://ropengov.github.io/rogtemplate/reference/rog_add_template_pkgdown.md)
-and
-[`rog_logo()`](https://ropengov.github.io/rogtemplate/reference/rog_logo.md).
+to update the site configuration and package metadata. It also updates
+`.Rbuildignore`.
 
 ## See also
 

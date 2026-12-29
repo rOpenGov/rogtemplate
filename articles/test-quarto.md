@@ -29,7 +29,7 @@ your repository (see the `install-quarto` parameter for more details).
 
 ## Limitations
 
-- Callouts are not currently supported
+- This vignette does not test callout rendering. See the related issue
   (<https://github.com/quarto-dev/quarto-cli/issues/9963>).
 
 - **pkgdown** assumes that you are using [**Quarto** vignette
@@ -93,7 +93,7 @@ Figure 1: Cute puppies
 ### Equations
 
 \frac{\partial \mathrm C}{ \partial \mathrm t } + \frac{1}{2}\sigma^{2}
-\mathrm S^{2} \frac{\partial^{2} \mathrm C}{\partial \mathrm C^2} +
+\mathrm S^{2} \frac{\partial^{2} \mathrm C}{\partial \mathrm S^2} +
 \mathrm r \mathrm S \frac{\partial \mathrm C}{\partial \mathrm S}\\ =
 \mathrm r \mathrm C \tag{1}
 
@@ -123,6 +123,6 @@ Cross-references
 
 Footnotes
 
-Callouts
+Verify callout rendering in **pkgdown**
 
 [^1]: And here is the footnote.

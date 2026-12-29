@@ -9,8 +9,8 @@ Please do not use it for your own code.
 ## Using rogtemplate
 
 You can deploy your **pkgdown** site with **rogtemplate** through a
-**GitHub Actions** workflow or build it locally. The workflow runs
-automatically after setup. A local build gives you more control.
+**GitHub Actions** workflow or build it locally. A local build gives you
+more control.
 
 ### Option A: deploy with a GitHub Action
 
@@ -19,8 +19,10 @@ workflow
 file](https://github.com/rOpenGov/rogtemplate/blob/main/inst/yaml/rogtemplate-gh-pages.yaml)
 to your `.github/workflows/` folder.
 
-Then go to *YOUR_GITHUB_REPO \> Settings \> Pages* and configure
-**GitHub Pages** to publish from the `gh-pages` branch.
+The workflow runs when you push to `main` or `master`, push a tag or
+start it manually. After the first successful deployment, go to
+*Settings \> Pages* in your repository and configure **GitHub Pages** to
+publish from the `gh-pages` branch.
 
 ### Option B: build after installing rogtemplate
 
@@ -46,7 +48,7 @@ Use
 to set up the workflow described above. The deployment is still
 performed by **GitHub Actions**.
 
-To build your package locally into the `docs` folder, use:
+To build your package website locally into the `docs` folder, use:
 
 ``` r
 

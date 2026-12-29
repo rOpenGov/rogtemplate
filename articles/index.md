@@ -33,7 +33,7 @@ Articles used to test dropdown menus in the article navbar.
   Check how **pkgdown** renders **ggplot2** figures in article pages.
 
 - [Testing syntax
-  highlighter](https://ropengov.github.io/rogtemplate/articles/menu/highlight.md):
+  highlighting](https://ropengov.github.io/rogtemplate/articles/menu/highlight.md):
 
   Check how **pkgdown** highlights **R** code blocks and inline syntax.
 
@@ -97,4 +97,4 @@ These articles are available from the articles index.
 - [Leaflet
   example](https://ropengov.github.io/rogtemplate/articles/test/leaflet.md):
 
-  Check **leaflet** widgets styling inside **pkgdown** articles.
+  Check how **pkgdown** styles **leaflet** widgets in articles.

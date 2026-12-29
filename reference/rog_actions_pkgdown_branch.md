@@ -1,6 +1,6 @@
 # Deploy a pkgdown site with GitHub Actions
 
-Create a GitHub Action workflow that builds a
+Create a GitHub Actions workflow that builds a
 [pkgdown](https://CRAN.R-project.org/package=pkgdown) site from your
 package and deploys it to the `gh-pages` branch.
 
