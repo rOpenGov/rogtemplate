@@ -1,6 +1,6 @@
 # Package index
 
-## Site setup helpers
+## Site setup and deployment
 
 Configure the rOpenGov **pkgdown** template, build a site locally or
 deploy it with GitHub Actions.
@@ -12,7 +12,7 @@ deploy it with GitHub Actions.
 - [`rog_build()`](https://ropengov.github.io/rogtemplate/reference/rog_build.md)
   : Build your pkgdown site locally
 
-## Package asset helpers
+## Package branding
 
 Create package logos and favicons, add an rOpenGov badge to a README or
 load the rOpenGov font.
@@ -24,7 +24,7 @@ load the rOpenGov font.
 - [`rog_logo()`](https://ropengov.github.io/rogtemplate/reference/rog_logo.md)
   : Create a logo for your rOpenGov package
 
-## rOpenGov color palettes
+## Color palettes
 
 Generate sequential, gradient and qualitative palettes for plots.
 
@@ -34,9 +34,9 @@ Generate sequential, gradient and qualitative palettes for plots.
   [`rog_qualitative_pal()`](https://ropengov.github.io/rogtemplate/reference/rog_pals.md)
   : rOpenGov color palettes
 
-## About the package
+## About rogtemplate
 
-Package overview, authors and project links.
+Learn about **rogtemplate**, its authors and related resources.
 
 - [`rogtemplate`](https://ropengov.github.io/rogtemplate/reference/rogtemplate-package.md)
   [`rogtemplate-package`](https://ropengov.github.io/rogtemplate/reference/rogtemplate-package.md)

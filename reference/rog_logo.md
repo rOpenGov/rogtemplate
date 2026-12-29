@@ -73,7 +73,7 @@ to create the logo as part of a local site build.
 and [pkgdown](https://CRAN.R-project.org/package=pkgdown)'s
 [`pkgdown::build_favicons()`](https://pkgdown.r-lib.org/reference/build_favicons.html).
 
-Package asset helpers:
+Package branding:
 [`rog_badge_ropengov()`](https://ropengov.github.io/rogtemplate/reference/rog_badge_ropengov.md),
 [`rog_load_font()`](https://ropengov.github.io/rogtemplate/reference/rog_load_font.md)
 
@@ -83,7 +83,7 @@ Package asset helpers:
 tmp <- tempfile(fileext = ".png")
 rog_logo("test a package", tmp, overwrite = FALSE, favicons = FALSE)
 #> ✔ Loaded the "B612 Mono" font.
-#> ✔ Created logo at /tmp/RtmpKITA3Y/file2160595d077f.png.
+#> ✔ Created logo at /tmp/Rtmpo2llBl/file1fbe7e42fd00.png.
 
 # Display the logo.
 logo <- magick::image_read(tmp)

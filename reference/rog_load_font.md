@@ -25,7 +25,7 @@ for registering fonts and
 [`showtext::showtext_auto()`](https://rdrr.io/pkg/showtext/man/showtext_auto.html)
 for rendering them in plots.
 
-Package asset helpers:
+Package branding:
 [`rog_badge_ropengov()`](https://ropengov.github.io/rogtemplate/reference/rog_badge_ropengov.md),
 [`rog_logo()`](https://ropengov.github.io/rogtemplate/reference/rog_logo.md)
 

@@ -82,14 +82,18 @@ Pages** settings under *YOUR_GITHUB_REPO \> Settings \> Pages*.
 
 ## Package assets and palettes
 
-**rogtemplate** also provides package asset helpers for badges, logos
-and fonts, plus rOpenGov color palettes. See the [reference
-index](https://ropengov.github.io/rogtemplate/reference/index.html) for
-details.
+- [Create a package logo and
+  favicons](https://ropengov.github.io/rogtemplate/reference/rog_logo.md).
+- [Add an rOpenGov badge to your
+  README](https://ropengov.github.io/rogtemplate/reference/rog_badge_ropengov.md).
+- [Load the B612 Mono
+  font](https://ropengov.github.io/rogtemplate/reference/rog_load_font.md).
+- [Choose an rOpenGov color
+  palette](https://ropengov.github.io/rogtemplate/reference/rog_pals.md).
 
 # Package index
 
-## Site setup helpers
+## Site setup and deployment
 
 Configure the rOpenGov **pkgdown** template, build a site locally or
 deploy it with GitHub Actions.
@@ -101,7 +105,7 @@ deploy it with GitHub Actions.
 - [`rog_build()`](https://ropengov.github.io/rogtemplate/reference/rog_build.md)
   : Build your pkgdown site locally
 
-## Package asset helpers
+## Package branding
 
 Create package logos and favicons, add an rOpenGov badge to a README or
 load the rOpenGov font.
@@ -113,7 +117,7 @@ load the rOpenGov font.
 - [`rog_logo()`](https://ropengov.github.io/rogtemplate/reference/rog_logo.md)
   : Create a logo for your rOpenGov package
 
-## rOpenGov color palettes
+## Color palettes
 
 Generate sequential, gradient and qualitative palettes for plots.
 
@@ -123,9 +127,9 @@ Generate sequential, gradient and qualitative palettes for plots.
   [`rog_qualitative_pal()`](https://ropengov.github.io/rogtemplate/reference/rog_pals.md)
   : rOpenGov color palettes
 
-## About the package
+## About rogtemplate
 
-Package overview, authors and project links.
+Learn about **rogtemplate**, its authors and related resources.
 
 - [`rogtemplate`](https://ropengov.github.io/rogtemplate/reference/rogtemplate-package.md)
   [`rogtemplate-package`](https://ropengov.github.io/rogtemplate/reference/rogtemplate-package.md)
@@ -144,7 +148,7 @@ Explore rOpenGov package downloads and dashboard rendering.
 
 ### Precomputed articles
 
-Articles used to check precomputed R Markdown and Quarto output.
+Compare precomputed R Markdown and Quarto output.
 
 - [Precomputed Quarto
   vignette](https://ropengov.github.io/rogtemplate/articles/precompute-quarto.md):
@@ -156,9 +160,9 @@ Articles used to check precomputed R Markdown and Quarto output.
 
   Check how **pkgdown** handles a precomputed **R Markdown** vignette.
 
-### Menu examples
+### Navigation examples
 
-Articles used to test dropdown menus in the article navbar.
+Explore dropdown menus in the navigation bar.
 
 - [ggplot2
   example](https://ropengov.github.io/rogtemplate/articles/menu/ggplot2.md):
@@ -172,8 +176,8 @@ Articles used to test dropdown menus in the article navbar.
 
 ### Quarto examples
 
-Check Quarto article rendering, cross-references, citations and
-shortcodes.
+Check how Quarto renders cross-references, citations, shortcodes and
+**leaflet** maps.
 
 - [Quarto
   vignettes](https://ropengov.github.io/rogtemplate/articles/test-quarto.md):
@@ -187,10 +191,14 @@ shortcodes.
   Check **Quarto**-specific article features such as citations and
   shortcodes.
 
+- [Leaflet
+  example](https://ropengov.github.io/rogtemplate/articles/test/leaflet.md):
+
+  Check how **pkgdown** styles **leaflet** widgets in articles.
+
 ### R Markdown feature tests
 
 Check code rendering, layouts, tables and HTML widgets in **pkgdown**.
-These articles are available from the articles index.
 
 - [Output
   rendering](https://ropengov.github.io/rogtemplate/articles/test/rendering.md):
@@ -226,8 +234,3 @@ These articles are available from the articles index.
   widgets](https://ropengov.github.io/rogtemplate/articles/test/widgets.md):
 
   Check HTML widget rendering and layout inside **pkgdown** articles.
-
-- [Leaflet
-  example](https://ropengov.github.io/rogtemplate/articles/test/leaflet.md):
-
-  Check how **pkgdown** styles **leaflet** widgets in articles.

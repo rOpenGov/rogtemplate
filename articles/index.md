@@ -11,7 +11,7 @@ Explore rOpenGov package downloads and dashboard rendering.
 
 ### Precomputed articles
 
-Articles used to check precomputed R Markdown and Quarto output.
+Compare precomputed R Markdown and Quarto output.
 
 - [Precomputed Quarto
   vignette](https://ropengov.github.io/rogtemplate/articles/precompute-quarto.md):
@@ -23,9 +23,9 @@ Articles used to check precomputed R Markdown and Quarto output.
 
   Check how **pkgdown** handles a precomputed **R Markdown** vignette.
 
-### Menu examples
+### Navigation examples
 
-Articles used to test dropdown menus in the article navbar.
+Explore dropdown menus in the navigation bar.
 
 - [ggplot2
   example](https://ropengov.github.io/rogtemplate/articles/menu/ggplot2.md):
@@ -39,8 +39,8 @@ Articles used to test dropdown menus in the article navbar.
 
 ### Quarto examples
 
-Check Quarto article rendering, cross-references, citations and
-shortcodes.
+Check how Quarto renders cross-references, citations, shortcodes and
+**leaflet** maps.
 
 - [Quarto
   vignettes](https://ropengov.github.io/rogtemplate/articles/test-quarto.md):
@@ -54,10 +54,14 @@ shortcodes.
   Check **Quarto**-specific article features such as citations and
   shortcodes.
 
+- [Leaflet
+  example](https://ropengov.github.io/rogtemplate/articles/test/leaflet.md):
+
+  Check how **pkgdown** styles **leaflet** widgets in articles.
+
 ### R Markdown feature tests
 
 Check code rendering, layouts, tables and HTML widgets in **pkgdown**.
-These articles are available from the articles index.
 
 - [Output
   rendering](https://ropengov.github.io/rogtemplate/articles/test/rendering.md):
@@ -93,8 +97,3 @@ These articles are available from the articles index.
   widgets](https://ropengov.github.io/rogtemplate/articles/test/widgets.md):
 
   Check HTML widget rendering and layout inside **pkgdown** articles.
-
-- [Leaflet
-  example](https://ropengov.github.io/rogtemplate/articles/test/leaflet.md):
-
-  Check how **pkgdown** styles **leaflet** widgets in articles.

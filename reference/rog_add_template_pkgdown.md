@@ -34,7 +34,7 @@ and
 See also [usethis](https://CRAN.R-project.org/package=usethis)'s
 [`usethis::use_tidy_description()`](https://usethis.r-lib.org/reference/tidyverse.html).
 
-Site setup helpers:
+Site setup and deployment:
 [`rog_actions_pkgdown_branch()`](https://ropengov.github.io/rogtemplate/reference/rog_actions_pkgdown_branch.md),
 [`rog_build()`](https://ropengov.github.io/rogtemplate/reference/rog_build.md)
 

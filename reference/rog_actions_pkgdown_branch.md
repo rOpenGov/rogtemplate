@@ -31,6 +31,6 @@ This function is called for its side effects and returns
 [`usethis::use_github_action()`](https://usethis.r-lib.org/reference/use_github_action.html)
 for creating workflows from other templates.
 
-Site setup helpers:
+Site setup and deployment:
 [`rog_add_template_pkgdown()`](https://ropengov.github.io/rogtemplate/reference/rog_add_template_pkgdown.md),
 [`rog_build()`](https://ropengov.github.io/rogtemplate/reference/rog_build.md)

@@ -32,7 +32,7 @@ indicating whether the README changed. Otherwise, it returns
 [usethis](https://CRAN.R-project.org/package=usethis)'s
 [`usethis::use_badge()`](https://usethis.r-lib.org/reference/badges.html).
 
-Package asset helpers:
+Package branding:
 [`rog_load_font()`](https://ropengov.github.io/rogtemplate/reference/rog_load_font.md),
 [`rog_logo()`](https://ropengov.github.io/rogtemplate/reference/rog_logo.md)
 

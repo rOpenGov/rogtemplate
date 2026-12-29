@@ -98,6 +98,6 @@ for logo and favicon options, and
 [`pkgdown::build_site()`](https://pkgdown.r-lib.org/reference/build_site.html)
 for site build options.
 
-Site setup helpers:
+Site setup and deployment:
 [`rog_actions_pkgdown_branch()`](https://ropengov.github.io/rogtemplate/reference/rog_actions_pkgdown_branch.md),
 [`rog_add_template_pkgdown()`](https://ropengov.github.io/rogtemplate/reference/rog_add_template_pkgdown.md)
