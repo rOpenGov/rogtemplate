@@ -29,7 +29,7 @@ rog_badge_ropengov(install = FALSE)
 \seealso{
 \CRANpkg{usethis}'s \code{\link[usethis:use_badge]{usethis::use_badge()}}.
 
-Package asset helpers:
+Package branding:
 \code{\link[=rog_load_font]{rog_load_font()}},
 \code{\link[=rog_logo]{rog_logo()}}
 }

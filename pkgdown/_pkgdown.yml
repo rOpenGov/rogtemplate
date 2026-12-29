@@ -22,28 +22,28 @@ navbar:
         href: https://ropengov.github.io/pxweb/
 
 reference:
-- title: Site setup helpers
+- title: Site setup and deployment
   desc: >
     Configure the rOpenGov **pkgdown** template, build a site locally or
     deploy it with GitHub Actions.
 - contents:
   - has_concept("site")
 
-- title: Package asset helpers
+- title: Package branding
   desc: >
     Create package logos and favicons, add an rOpenGov badge to a README
     or load the rOpenGov font.
 - contents:
   - has_concept("assets")
 
-- title: rOpenGov color palettes
+- title: Color palettes
   desc: >
     Generate sequential, gradient and qualitative palettes for plots.
 - contents:
   - has_concept("palettes")
 
-- title: About the package
-  desc: Package overview, authors and project links.
+- title: About rogtemplate
+  desc: Learn about **rogtemplate**, its authors and related resources.
 - contents:
   - rogtemplate-package
 
@@ -56,30 +56,31 @@ articles:
 
 - title: Precomputed articles
   desc: >
-    Articles used to check precomputed R Markdown and Quarto output.
+    Compare precomputed R Markdown and Quarto output.
   navbar: Precomputed
   contents:
   - starts_with("precompute")
 
-- title: Menu examples
+- title: Navigation examples
   desc: >
-    Articles used to test dropdown menus in the article navbar.
-  navbar: Menu bar
+    Explore dropdown menus in the navigation bar.
+  navbar: Navigation
   contents:
   - starts_with("menu/")
 
 - title: Quarto examples
   desc: >
-    Check Quarto article rendering, cross-references, citations and shortcodes.
+    Check how Quarto renders cross-references, citations, shortcodes and
+    **leaflet** maps.
   navbar: Quarto
   contents:
   - test-quarto
   - test/quarto-features
+  - test/leaflet
 
 - title: R Markdown feature tests
   desc: >
     Check code rendering, layouts, tables and HTML widgets in **pkgdown**.
-    These articles are available from the articles index.
   contents:
   - test/rendering
   - test/code
@@ -88,4 +89,3 @@ articles:
   - test/long-toc
   - test/reactable
   - test/widgets
-  - test/leaflet

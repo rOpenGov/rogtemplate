@@ -24,7 +24,7 @@ your package and deploys it to the \code{gh-pages} branch.
 \CRANpkg{usethis}'s \code{\link[usethis:use_github_action]{usethis::use_github_action()}} for creating
 workflows from other templates.
 
-Site setup helpers:
+Site setup and deployment:
 \code{\link[=rog_add_template_pkgdown]{rog_add_template_pkgdown()}},
 \code{\link[=rog_build]{rog_build()}}
 }

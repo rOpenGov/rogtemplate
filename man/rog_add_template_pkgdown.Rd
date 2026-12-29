@@ -21,8 +21,8 @@ This function preserves the site URL in \verb{_pkgdown.yml} and the issue tracke
 in DESCRIPTION. It adds the site and repository URLs to DESCRIPTION if
 missing. It also updates the Schema.org metadata in DESCRIPTION.
 
-This function replaces the current theme and removes the \code{path}, \code{bootswatch},
-\code{bslib} and \code{params.bootswatch} settings under \code{template}.
+This function replaces the current theme and removes the \code{path},
+\code{bootswatch}, \code{bslib} and \code{params.bootswatch} settings under \code{template}.
 }
 \examples{
 \dontrun{
@@ -36,7 +36,7 @@ The \CRANpkg{pkgdown} vignettes
 \code{vignette("linking", package = "pkgdown")}. See also
 \CRANpkg{usethis}'s \code{\link[usethis:use_tidy_description]{usethis::use_tidy_description()}}.
 
-Site setup helpers:
+Site setup and deployment:
 \code{\link[=rog_actions_pkgdown_branch]{rog_actions_pkgdown_branch()}},
 \code{\link[=rog_build]{rog_build()}}
 }

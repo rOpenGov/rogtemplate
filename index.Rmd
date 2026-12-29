@@ -110,7 +110,7 @@ settings under *YOUR_GITHUB_REPO > Settings > Pages*.
 
 ## Package assets and palettes
 
-**rogtemplate** also provides package asset helpers for badges, logos and fonts,
-plus rOpenGov color palettes. See the
-[reference index](https://ropengov.github.io/rogtemplate/reference/index.html)
-for details.
+-   [Create a package logo and favicons](reference/rog_logo.html).
+-   [Add an rOpenGov badge to your README](reference/rog_badge_ropengov.html).
+-   [Load the B612 Mono font](reference/rog_load_font.html).
+-   [Choose an rOpenGov color palette](reference/rog_pals.html).

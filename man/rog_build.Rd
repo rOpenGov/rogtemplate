@@ -50,7 +50,7 @@ package metadata. It also updates \code{.Rbuildignore}.
 \code{\link[=rog_logo]{rog_logo()}} for logo and favicon options, and
 \CRANpkg{pkgdown}'s \code{\link[pkgdown:build_site]{pkgdown::build_site()}} for site build options.
 
-Site setup helpers:
+Site setup and deployment:
 \code{\link[=rog_actions_pkgdown_branch]{rog_actions_pkgdown_branch()}},
 \code{\link[=rog_add_template_pkgdown]{rog_add_template_pkgdown()}}
 }

@@ -24,7 +24,7 @@ rog_load_font()
 and \CRANpkg{showtext}'s \code{\link[showtext:showtext_auto]{showtext::showtext_auto()}} for rendering them
 in plots.
 
-Package asset helpers:
+Package branding:
 \code{\link[=rog_badge_ropengov]{rog_badge_ropengov()}},
 \code{\link[=rog_logo]{rog_logo()}}
 }

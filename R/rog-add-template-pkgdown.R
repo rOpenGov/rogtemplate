@@ -8,8 +8,8 @@
 #' in DESCRIPTION. It adds the site and repository URLs to DESCRIPTION if
 #' missing. It also updates the Schema.org metadata in DESCRIPTION.
 #'
-#' This function replaces the current theme and removes the `path`, `bootswatch`,
-#' `bslib` and `params.bootswatch` settings under `template`.
+#' This function replaces the current theme and removes the `path`,
+#' `bootswatch`, `bslib` and `params.bootswatch` settings under `template`.
 #'
 #' @inherit rog_actions_pkgdown_branch return
 #' @seealso The \CRANpkg{pkgdown} vignettes

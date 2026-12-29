@@ -60,7 +60,7 @@ plot(logo)
 \CRANpkg{usethis}'s \code{\link[usethis:use_logo]{usethis::use_logo()}} and \CRANpkg{pkgdown}'s
 \code{\link[pkgdown:build_favicons]{pkgdown::build_favicons()}}.
 
-Package asset helpers:
+Package branding:
 \code{\link[=rog_badge_ropengov]{rog_badge_ropengov()}},
 \code{\link[=rog_load_font]{rog_load_font()}}
 }
