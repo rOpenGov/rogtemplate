@@ -12,8 +12,9 @@ A \link[base:character]{character} string containing the font family
 name, \code{"B612 Mono"}.
 }
 \description{
-Load the current rOpenGov font,
-\href{https://fonts.google.com/specimen/B612+Mono}{B612 Mono}.
+Register \href{https://fonts.google.com/specimen/B612+Mono}{B612 Mono} and
+enable automatic text rendering with \code{\link[showtext:showtext_auto]{showtext::showtext_auto()}} for
+subsequent plots.
 }
 \examples{
 rog_load_font()

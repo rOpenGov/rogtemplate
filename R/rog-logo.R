@@ -56,7 +56,7 @@ rog_logo <- function(
   if (isFALSE(overwrite) && file.exists(filename)) {
     filename <- tempfile(fileext = ".png")
     cli::cli_inform(c(
-      "!" = "Existing logo detected, using a temporary output file.",
+      "!" = "Existing logo detected. Using a temporary output file.",
       "i" = paste(
         "Set {.arg overwrite} to {.code TRUE} to replace the existing",
         "logo."
@@ -125,11 +125,19 @@ rog_logo <- function(
   }
 }
 
+#' Build pkgdown favicons
+#'
+#' @param ... Arguments passed to [pkgdown::build_favicons()].
+#' @returns The value returned by [pkgdown::build_favicons()].
+#' @noRd
 build_pkgdown_favicons <- function(...) {
   pkgdown::build_favicons(...) # nocov
 }
 
-#' Get package name
+#' Read the package name from `DESCRIPTION` in the current directory
+#'
+#' @returns A one-row, one-column [matrix][base::matrix] containing the
+#'   `Package` field as a character string.
 #' @noRd
 package_name <- function() {
   desc_path <- file.path(normalizePath("."), "DESCRIPTION")
@@ -147,8 +155,9 @@ package_name <- function() {
 
 #' Load the rogtemplate font
 #'
-#' Load the current rOpenGov font,
-#' [B612 Mono](https://fonts.google.com/specimen/B612+Mono).
+#' Register [B612 Mono](https://fonts.google.com/specimen/B612+Mono) and
+#' enable automatic text rendering with [showtext::showtext_auto()] for
+#' subsequent plots.
 #'
 #' @returns A [character][base::character] string containing the font family
 #'   name, `"B612 Mono"`.

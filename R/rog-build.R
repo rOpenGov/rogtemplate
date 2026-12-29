@@ -3,10 +3,12 @@
 #' A wrapper around \CRANpkg{pkgdown}'s [`pkgdown::build_site()`].
 #'
 #' @details
-#' This function also calls [rog_add_template_pkgdown()] and [rog_logo()].
+#' Before building the site, this function calls [rog_logo()] to create a logo
+#' and [rog_add_template_pkgdown()] to update the site configuration and
+#' package metadata. It also updates `.Rbuildignore`.
 #'
 #' @inheritParams rog_actions_pkgdown_branch pkg
-#' @inheritDotParams rog_logo overwrite favicons p_x p_y p_size
+#' @inheritDotParams rog_logo pkgname filename overwrite favicons p_x p_y p_size
 #' @inheritDotParams pkgdown::build_site examples preview new_process install
 #' @inherit rog_actions_pkgdown_branch return
 #' @seealso [rog_logo()] for logo and favicon options, and
@@ -33,6 +35,11 @@ rog_build <- function(pkg = ".", ...) {
   invisible()
 }
 
+#' Build the pkgdown site
+#'
+#' @param ... Arguments passed to [pkgdown::build_site()].
+#' @returns The value returned by [pkgdown::build_site()].
+#' @noRd
 build_pkgdown_site <- function(...) {
   pkgdown::build_site(...) # nocov
 }

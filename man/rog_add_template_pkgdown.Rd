@@ -19,7 +19,10 @@ corresponding paths to \code{.Rbuildignore}.
 \details{
 This function preserves the site URL in \verb{_pkgdown.yml} and the issue tracker
 in DESCRIPTION. It adds the site and repository URLs to DESCRIPTION if
-missing.
+missing. It also updates the Schema.org metadata in DESCRIPTION.
+
+This function replaces the current theme and removes the \code{path}, \code{bootswatch},
+\code{bslib} and \code{params.bootswatch} settings under \code{template}.
 }
 \examples{
 \dontrun{

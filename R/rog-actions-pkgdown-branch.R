@@ -1,6 +1,6 @@
 #' Deploy a pkgdown site with GitHub Actions
 #'
-#' Create a GitHub Action workflow that builds a \CRANpkg{pkgdown} site from
+#' Create a GitHub Actions workflow that builds a \CRANpkg{pkgdown} site from
 #' your package and deploys it to the `gh-pages` branch.
 #'
 #' @param pkg Path to the package.

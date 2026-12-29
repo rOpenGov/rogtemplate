@@ -1,5 +1,5 @@
 ---
-title: "Testing syntax highlighter"
+title: "Testing syntax highlighting"
 description: >
   Check how **pkgdown** highlights **R** code blocks and inline syntax.
 ---

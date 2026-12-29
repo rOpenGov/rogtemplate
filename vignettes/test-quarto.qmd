@@ -41,10 +41,7 @@ repository (see the `install-quarto` parameter for more details).
 
 ## Limitations
 
-<!-- FIXME: This section says callouts are unsupported, but the to-do list
-marks them as complete. Clarify the supported callout types and conditions. -->
-
--   Callouts are not currently supported
+-   This vignette does not test callout rendering. See the related issue
     (<https://github.com/quarto-dev/quarto-cli/issues/9963>).
 
 -   **pkgdown** assumes that you are using [**Quarto** vignette
@@ -100,7 +97,7 @@ Cute puppies
 
 $$
 \frac{\partial \mathrm C}{ \partial \mathrm t } + \frac{1}{2}\sigma^{2} \mathrm S^{2}
-\frac{\partial^{2} \mathrm C}{\partial \mathrm C^2}
+\frac{\partial^{2} \mathrm C}{\partial \mathrm S^2}
   + \mathrm r \mathrm S \frac{\partial \mathrm C}{\partial \mathrm S}\ =
   \mathrm r \mathrm C
 $$ {#eq-black-scholes}
@@ -122,4 +119,4 @@ the behavior of financial derivatives, most commonly options.
 -   [x] Equations
 -   [x] Cross-references
 -   [x] Footnotes
--   [x] Callouts
+-   [ ] Verify callout rendering in **pkgdown**

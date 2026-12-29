@@ -17,7 +17,7 @@ This function is called for its side effects and returns
 \code{\link[base:NULL]{NULL}} invisibly.
 }
 \description{
-Create a GitHub Action workflow that builds a \CRANpkg{pkgdown} site from
+Create a GitHub Actions workflow that builds a \CRANpkg{pkgdown} site from
 your package and deploys it to the \code{gh-pages} branch.
 }
 \seealso{

@@ -13,6 +13,8 @@ rog_build(pkg = ".", ...)
 \item{...}{
   Arguments passed on to \code{\link{rog_logo}}, \code{\link[pkgdown:build_site]{pkgdown::build_site}}
   \describe{
+    \item{\code{pkgname}}{Name of the package. If not supplied, the name is detected
+from DESCRIPTION.}
     \item{\code{overwrite}}{Whether to overwrite the current logo. If \code{FALSE} and
 \code{filename} already exists, save the new logo to a temporary file instead.
 Replacing the default PNG also removes the old \code{man/figures/logo.svg}.}
@@ -21,6 +23,7 @@ Replacing the default PNG also removes the old \code{man/figures/logo.svg}.}
     \item{\code{p_x}}{x position for package name}
     \item{\code{p_y}}{y position for package name}
     \item{\code{p_size}}{font size for package name}
+    \item{\code{filename}}{filename to save sticker}
     \item{\code{examples}}{Run examples?}
     \item{\code{preview}}{If \code{TRUE}, or \code{is.na(preview) && interactive()}, will preview
 freshly generated section in browser.}
@@ -39,7 +42,9 @@ This function is called for its side effects and returns
 A wrapper around \CRANpkg{pkgdown}'s \code{\link[pkgdown:build_site]{pkgdown::build_site()}}.
 }
 \details{
-This function also calls \code{\link[=rog_add_template_pkgdown]{rog_add_template_pkgdown()}} and \code{\link[=rog_logo]{rog_logo()}}.
+Before building the site, this function calls \code{\link[=rog_logo]{rog_logo()}} to create a logo
+and \code{\link[=rog_add_template_pkgdown]{rog_add_template_pkgdown()}} to update the site configuration and
+package metadata. It also updates \code{.Rbuildignore}.
 }
 \seealso{
 \code{\link[=rog_logo]{rog_logo()}} for logo and favicon options, and
