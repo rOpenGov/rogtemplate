@@ -7,7 +7,7 @@
 Downloads of [rOpenGov](https://ropengov.org/) packages from CRAN.
 
 Data cover 2016 through 2026-12-29. Active and archived packages are
-included; the current month may be incomplete.
+included. The current month may be incomplete.
 
 No CRAN releases detected: californiaalw, digitransit, dkstat, europarl,
 fmi2, geodk, kelaopendata, mpg, ogdindiar, openthl, rogtemplate, rqog,
