@@ -1,4 +1,4 @@
-# Testing syntax highlighting
+# Syntax highlighting
 
 Test how **pkgdown** highlights **R** code:
 
@@ -7,12 +7,10 @@ Test how **pkgdown** highlights **R** code:
 library("knitr")
 library("rmarkdown")
 
-
 library(sf)
 library(jsonlite)
 library(rnaturalearth)
 library(dplyr)
-
 
 df <- fromJSON("https://raw.githubusercontent.com/dieghernan/Country-Codes-and-International-Organizations/master/outputs/Countrycodesfull.json")
 # Identify the Commonwealth acronym.
@@ -23,7 +21,6 @@ kable(
   orgsdb[grep("Common", orgsdb$org_name, fixed = TRUE), ],
   format = "markdown"
 )
-
 
 ISO_memcol <- function(df,
                        orgtosearch) {
@@ -38,7 +35,6 @@ ISO_memcol <- function(df,
 }
 df_org <- ISO_memcol(df, "C")
 
-
 df_org |>
   count(C) |>
   kable(format = "markdown")
@@ -52,7 +48,6 @@ df_org |>
   ) |>
   head() |>
   kable(format = "markdown")
-
 
 testmap <- ne_countries(50,
   "countries",
@@ -78,7 +73,6 @@ ISOCommon <- df_org |>
   )
 tiny <- left_join(tiny, ISOCommon)
 tiny$C <- coalesce(tiny$C, tiny$C_sov)
-
 
 # Project the map.
 testmap_rob <- st_transform(testmap, "+proj=robin")
@@ -112,12 +106,10 @@ plot(
   add = TRUE
 )
 
-testmap_rob_c <- testmap_rob |>
-  filter(!is.na(C)) |>
-  st_geometry()
-
+testmap_members <- testmap_rob |>
+  filter(!is.na(C))
 plot(
-  testmap_rob_c,
+  st_geometry(testmap_members),
   col = "#346733",
   border = "#FFFFFF",
   lwd = 0.1,
@@ -133,26 +125,20 @@ plot(
   pch = 21
 )
 # Add dependent tiny countries.
-tiny_rob_dependent <- tiny_rob |>
-  filter(!is.na(C)) |>
-  filter(!is.na(ISO_3166_3.sov)) |>
-  st_geometry()
-
+tiny_dependent <- tiny_rob |>
+  filter(!is.na(C), !is.na(ISO_3166_3.sov))
 plot(
-  tiny_rob_dependent,
+  st_geometry(tiny_dependent),
   bg = "#C6DEBD",
   col = "#000000",
   pch = 21,
   add = TRUE
 )
 # Add independent tiny countries.
-tiny_rob_independent <- tiny_rob |>
-  filter(!is.na(C)) |>
-  filter(is.na(ISO_3166_3.sov)) |>
-  st_geometry()
-
+tiny_independent <- tiny_rob |>
+  filter(!is.na(C), is.na(ISO_3166_3.sov))
 plot(
-  tiny_rob_independent,
+  st_geometry(tiny_independent),
   bg = "#346733",
   col = "#000000",
   pch = 21,

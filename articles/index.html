@@ -19,21 +19,25 @@
 <li class="active nav-item dropdown">
   <button class="nav-link dropdown-toggle" type="button" id="dropdown-articles" data-bs-toggle="dropdown" aria-expanded="false" aria-haspopup="true">Articles</button>
   <ul class="dropdown-menu" aria-labelledby="dropdown-articles"><li><hr class="dropdown-divider"></li>
-    <li><h6 class="dropdown-header" data-toc-skip>Dashboards</h6></li>
+    <li><h6 class="dropdown-header" data-toc-skip>rOpenGov</h6></li>
     <li><a class="dropdown-item" href="../articles/downloads.html">Downloads of rOpenGov packages</a></li>
-    <li><hr class="dropdown-divider"></li>
-    <li><h6 class="dropdown-header" data-toc-skip>Precomputed</h6></li>
-    <li><a class="dropdown-item" href="../articles/precompute-quarto.html">Precomputed Quarto vignette</a></li>
-    <li><a class="dropdown-item" href="../articles/precompute.html">Precomputed R Markdown vignette</a></li>
-    <li><hr class="dropdown-divider"></li>
-    <li><h6 class="dropdown-header" data-toc-skip>Navigation</h6></li>
-    <li><a class="dropdown-item" href="../articles/menu/ggplot2.html">ggplot2 example</a></li>
-    <li><a class="dropdown-item" href="../articles/menu/highlight.html">Testing syntax highlighting</a></li>
     <li><hr class="dropdown-divider"></li>
     <li><h6 class="dropdown-header" data-toc-skip>Quarto</h6></li>
     <li><a class="dropdown-item" href="../articles/test-quarto.html">Quarto vignettes</a></li>
     <li><a class="dropdown-item" href="../articles/test/quarto-features.html">Quarto features</a></li>
+    <li><hr class="dropdown-divider"></li>
+    <li><h6 class="dropdown-header" data-toc-skip>Interactive</h6></li>
     <li><a class="dropdown-item" href="../articles/test/leaflet.html">Leaflet example</a></li>
+    <li><a class="dropdown-item" href="../articles/test/reactable.html">Reactable example</a></li>
+    <li><a class="dropdown-item" href="../articles/test/widgets.html">HTML widgets</a></li>
+    <li><hr class="dropdown-divider"></li>
+    <li><h6 class="dropdown-header" data-toc-skip>Navigation</h6></li>
+    <li><a class="dropdown-item" href="../articles/menu/ggplot2.html">ggplot2 example</a></li>
+    <li><a class="dropdown-item" href="../articles/menu/highlight.html">Syntax highlighting</a></li>
+    <li><hr class="dropdown-divider"></li>
+    <li><h6 class="dropdown-header" data-toc-skip>Precomputed</h6></li>
+    <li><a class="dropdown-item" href="../articles/precompute-quarto.html">Precomputed Quarto vignette</a></li>
+    <li><a class="dropdown-item" href="../articles/precompute.html">Precomputed R Markdown vignette</a></li>
     <li><hr class="dropdown-divider"></li>
     <li><a class="dropdown-item" href="../articles/index.html">More articles...</a></li>
   </ul></li>
@@ -64,59 +68,64 @@
     </div>
 
     <div class="section ">
-      <h3>Dashboards</h3>
+      <h3>rOpenGov community</h3>
       <div class="section-desc"><p>Explore rOpenGov package downloads and dashboard rendering.</p></div>
 
       <dl><dt><a href="downloads.html">Downloads of rOpenGov packages</a></dt>
         <dd><p>Explore CRAN download trends for rOpenGov packages.</p>
       </dd></dl></div>
     <div class="section ">
-      <h3>Precomputed articles</h3>
-      <div class="section-desc"><p>Compare precomputed R Markdown and Quarto output.</p></div>
+      <h3>Rendering examples</h3>
+      <div class="section-desc"><p>Compare how <strong>pkgdown</strong> displays lists, code and output on pages of different lengths.</p></div>
 
-      <dl><dt><a href="precompute-quarto.html">Precomputed Quarto vignette</a></dt>
-        <dd><p>Check how <strong>pkgdown</strong> handles a precomputed <strong>Quarto</strong> vignette.</p>
-        </dd><dt><a href="precompute.html">Precomputed R Markdown vignette</a></dt>
-        <dd><p>Check how <strong>pkgdown</strong> handles a precomputed <strong>R Markdown</strong> vignette.</p>
+      <dl><dt><a href="test/bullets.html">Bullets</a></dt>
+        <dd><p>Check list rendering, spacing and nested bullet styles.</p>
+        </dd><dt><a href="test/code.html">Code</a></dt>
+        <dd><p>Check code blocks, copy buttons and package code rendering.</p>
+        </dd><dt><a href="test/long-toc.html">Long table of contents</a></dt>
+        <dd><p>Check navigation and layout behavior for long article tables of contents.</p>
+        </dd><dt><a href="test/rendering.html">Output rendering</a></dt>
+        <dd><p>Check rendered output blocks, metadata display and article layout.</p>
+        </dd><dt><a href="test/short.html">A short page</a></dt>
+        <dd><p>Check footer placement on short article pages.</p>
       </dd></dl></div>
     <div class="section ">
-      <h3>Navigation examples</h3>
-      <div class="section-desc"><p>Explore dropdown menus in the navigation bar.</p></div>
-
-      <dl><dt><a href="menu/ggplot2.html">ggplot2 example</a></dt>
-        <dd><p>Check how <strong>pkgdown</strong> renders <strong>ggplot2</strong> figures in article pages.</p>
-        </dd><dt><a href="menu/highlight.html">Testing syntax highlighting</a></dt>
-        <dd><p>Check how <strong>pkgdown</strong> highlights <strong>R</strong> code blocks and inline syntax.</p>
-      </dd></dl></div>
-    <div class="section ">
-      <h3>Quarto examples</h3>
-      <div class="section-desc"><p>Check how Quarto renders cross-references, citations, shortcodes and <strong>leaflet</strong> maps.</p></div>
+      <h3>Quarto features</h3>
+      <div class="section-desc"><p>Explore callouts, diagrams and equations in <strong>Quarto</strong> articles.</p></div>
 
       <dl><dt><a href="test-quarto.html">Quarto vignettes</a></dt>
         <dd><p>Learn how <strong>pkgdown</strong> works with <strong>Quarto</strong> vignettes, including currently supported features and known limitations.</p>
         </dd><dt><a href="test/quarto-features.html">Quarto features</a></dt>
         <dd><p>Check <strong>Quarto</strong>-specific article features such as citations and shortcodes.</p>
-        </dd><dt><a href="test/leaflet.html">Leaflet example</a></dt>
-        <dd><p>Check how <strong>pkgdown</strong> styles <strong>leaflet</strong> widgets in articles.</p>
       </dd></dl></div>
     <div class="section ">
-      <h3>R Markdown feature tests</h3>
-      <div class="section-desc"><p>Check code rendering, layouts, tables and HTML widgets in <strong>pkgdown</strong>.</p></div>
+      <h3>Interactive content</h3>
+      <div class="section-desc"><p>Try interactive maps, tables and other HTML widgets.</p></div>
 
-      <dl><dt><a href="test/rendering.html">Output rendering</a></dt>
-        <dd><p>Check rendered output blocks, metadata display and article layout.</p>
-        </dd><dt><a href="test/code.html">Code</a></dt>
-        <dd><p>Check code blocks, copy buttons and package code rendering.</p>
-        </dd><dt><a href="test/bullets.html">Bullets</a></dt>
-        <dd><p>Check list rendering, spacing and nested bullet styles.</p>
-        </dd><dt><a href="test/short.html">A short page</a></dt>
-        <dd><p>Check footer placement on short article pages.</p>
-        </dd><dt><a href="test/long-toc.html">Long table of contents</a></dt>
-        <dd><p>Check navigation and layout behavior for long article tables of contents.</p>
-        </dd><dt><a href="test/reactable.html">reactable example</a></dt>
+      <dl><dt><a href="test/leaflet.html">Leaflet example</a></dt>
+        <dd><p>Check how <strong>pkgdown</strong> styles <strong>leaflet</strong> widgets in articles.</p>
+        </dd><dt><a href="test/reactable.html">Reactable example</a></dt>
         <dd><p>Check <strong>reactable</strong> widgets and table styling inside <strong>pkgdown</strong> articles.</p>
         </dd><dt><a href="test/widgets.html">HTML widgets</a></dt>
         <dd><p>Check HTML widget rendering and layout inside <strong>pkgdown</strong> articles.</p>
+      </dd></dl></div>
+    <div class="section ">
+      <h3>Navigation examples</h3>
+      <div class="section-desc"><p>Explore how the navigation bar groups articles in a dropdown menu.</p></div>
+
+      <dl><dt><a href="menu/ggplot2.html">ggplot2 example</a></dt>
+        <dd><p>Check how <strong>pkgdown</strong> renders <strong>ggplot2</strong> figures in article pages.</p>
+        </dd><dt><a href="menu/highlight.html">Syntax highlighting</a></dt>
+        <dd><p>Check how <strong>pkgdown</strong> highlights <strong>R</strong> code blocks and inline syntax.</p>
+      </dd></dl></div>
+    <div class="section ">
+      <h3>Precomputed articles</h3>
+      <div class="section-desc"><p>Compare precomputed output from <strong>R Markdown</strong> and <strong>Quarto</strong>.</p></div>
+
+      <dl><dt><a href="precompute-quarto.html">Precomputed Quarto vignette</a></dt>
+        <dd><p>Check how <strong>pkgdown</strong> handles a precomputed <strong>Quarto</strong> vignette.</p>
+        </dd><dt><a href="precompute.html">Precomputed R Markdown vignette</a></dt>
+        <dd><p>Check how <strong>pkgdown</strong> handles a precomputed <strong>R Markdown</strong> vignette.</p>
       </dd></dl></div>
   </main><aside class="col-md-3"><nav id="toc" aria-label="Table of contents"><h2>On this page</h2>
     </nav></aside></div>

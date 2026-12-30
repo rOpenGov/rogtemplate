@@ -1,10 +1,17 @@
 # Downloads of rOpenGov packages
 
-*Updated: 29 Dec 2026*
+*Updated: 30 Dec 2026*
 
 ## On CRAN
 
 Downloads of [rOpenGov](https://ropengov.org/) packages from CRAN.
+
+Data cover 2016 through 2026-12-29. Active and archived packages are
+included; the current month may be incomplete.
+
+No CRAN releases detected: californiaalw, digitransit, dkstat, europarl,
+fmi2, geodk, kelaopendata, mpg, ogdindiar, openthl, rogtemplate, rqog,
+rwfs, vipunen
 
 ### Monthly downloads
 
@@ -27,6 +34,9 @@ compared.](downloads_files/figure-html/unnamed-chunk-4-1.png)
 
 ## On Posit Package Manager
 
-Downloads and package metadata for [rOpenGov](https://ropengov.org/)
-packages from [**Posit Package
-Manager**](https://packagemanager.posit.co/client/#/).
+Package metadata for [rOpenGov](https://ropengov.org/) packages from
+[**Posit Package Manager**](https://packagemanager.posit.co/client/#/).
+
+Posit download counts are not shown because the metadata endpoint does
+not provide a verified reporting period. The table retains metadata for
+packages currently active on CRAN.

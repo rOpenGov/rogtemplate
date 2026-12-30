@@ -1,19 +1,20 @@
 # Quarto vignettes
 
 **pkgdown** uses **Quarto** only to generate HTML and then supplies its
-own CSS and JS. When **Quarto** introduces new features, **pkgdown** may
-not support them immediately. If you try something that does not work
-and is not mentioned explicitly below, please [file an
-issue](https://github.com/r-lib/pkgdown/issues) so the maintainers can
-investigate.
+own CSS and JavaScript. This means that when **Quarto** introduces new
+features, **pkgdown** may lag in supporting them. If you try something
+that does not work and is not mentioned explicitly below, please [file
+an issue](https://github.com/r-lib/pkgdown/issues) so the **pkgdown**
+maintainers can look into it.
 
 ## Operation
 
 **pkgdown** turns your articles directory into a **Quarto** project by
-temporarily adding a `_quarto.yml` file to it. You can add your own file
-to control options for all **Quarto** articles. If you do so and have a
-mix of `.qmd` and `.Rmd` files, include the following YAML so that **R
-Markdown** can continue to handle the `.Rmd` files:
+temporarily adding a `_quarto.yml` file to that directory. You can also
+add your own file to control options for all **Quarto** articles. If you
+do so and have a mix of `.qmd` and `.Rmd` files, you need to include the
+following YAML so that **R Markdown** can continue to handle the `.Rmd`
+files:
 
 ``` yaml
 project:
@@ -29,8 +30,9 @@ your repository (see the `install-quarto` parameter for more details).
 
 ## Limitations
 
-- This vignette does not test callout rendering. See the related issue
-  (<https://github.com/quarto-dev/quarto-cli/issues/9963>).
+- The callout examples in `test/quarto-features.qmd` use hand-written
+  HTML to test template styling. They do not test the conversion of
+  native **Quarto** callouts.
 
 - **pkgdown** assumes that you are using [**Quarto** vignette
   style](https://quarto-dev.github.io/quarto-r/articles/hello.html), or
@@ -40,12 +42,12 @@ your repository (see the `install-quarto` parameter for more details).
 
 - You cannot customize **Mermaid** styles with **Quarto** **Mermaid**
   themes. If you want to change the colors, provide your own custom CSS
-  as shown in the [**Quarto**
-  documentation](https://quarto.org/docs/authoring/diagrams.html#customizing-mermaid).
+  as shown in [the **Quarto**
+  docs](https://quarto.org/docs/authoring/diagrams.html#customizing-mermaid).
 
-- **pkgdown** passes the `lang` setting on to **Quarto**, but their
-  available languages do not match perfectly. See
-  <https://quarto.org/docs/authoring/language.html> to learn how to
+- **pkgdown** passes the `lang` setting on to **Quarto**, but the
+  available languages do not match perfectly. Learn more in
+  <https://quarto.org/docs/authoring/language.html>, including how to
   supply your own translations.
 
 ## Supported features
@@ -71,9 +73,10 @@ that they work.
 plot(1:3)
 ```
 
-![Scatter chart of values 1 to 3 against their indices 1 to 3. The three
-points lie on an ascending
-diagonal.](test-quarto_files/figure-html/unnamed-chunk-1-1.png)
+![Scatter plot of values 1 through 3 against their indices, labeled
+Index on the horizontal axis and 1:3 on the vertical axis. The three
+points lie on a rising diagonal, with each value equal to its
+index.](test-quarto_files/figure-html/unnamed-chunk-1-1.png)
 
 ### Figures
 
@@ -123,6 +126,6 @@ Cross-references
 
 Footnotes
 
-Verify callout rendering in **pkgdown**
+Styling for HTML callouts
 
 [^1]: And here is the footnote.

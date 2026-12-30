@@ -18,7 +18,7 @@ library(palmerpenguins)
 
 - 1:
 
-  Start with `penguins`.
+  Take `penguins`.
 
 - 2:
 
@@ -36,6 +36,9 @@ plt.show()
 
 ## Callout blocks
 
+These examples use hand-written HTML to check the template styles. They
+do not rely on **Quarto** converting native callout syntax.
+
 Note
 
 Callout types include `note`, `tip`, `warning`, `caution` and
@@ -43,18 +46,17 @@ Callout types include `note`, `tip`, `warning`, `caution` and
 
 Warning
 
-Callouts provide a simple way to draw attention to content, such as this
-warning.
+Callouts draw attention to important information, as in this warning.
 
 Important
 
-The callout type provides the expected heading, such as Note, Warning,
-Important, Tip or Caution.
+The HTML heading matches the callout type: Note, Warning, Important, Tip
+or Caution.
 
 Tip with title
 
-This is an example of a callout with a title. Providing a callout
-heading is optional.
+This HTML callout uses a custom heading. A callout can also omit the
+heading.
 
 Caution
 
@@ -86,21 +88,21 @@ flowchart LR
 
 ## Lists
 
-- Item 2
+- Item 2.
 
-  Continued (indent 4 spaces)
+  This continuation is indented by four spaces.
 
 Another example.
 
-1.  Ordered list
+1.  Ordered list.
 
-2.  Item 2
+2.  Item 2.
 
     ``` python
     print("Hello, World!")
     ```
 
-    1.  Sub-sub-item 1
+    1.  Sub-sub-item 1.
 
 A task list.
 
@@ -112,7 +114,7 @@ A definition.
 
 - Term:
 
-  Definition
+  Definition.
 
 ## Footnotes
 
@@ -120,7 +122,7 @@ Here is a footnote reference[^1] and another.[^2]
 
 This paragraph is not part of the footnote because it is not indented.
 
-Here is another numbered footnote.[^3]
+Here is another footnote reference.[^3]
 
 ## Equations
 
@@ -132,7 +134,7 @@ E = mc^{2}
 
 ## Other blocks
 
-Line Block  
+Line block  
   Spaces and newlines  
   are preserved
 
@@ -148,7 +150,7 @@ Em dash: —
 
 ## Shortcodes
 
-The subtitle of this document is as follows: Using this for shortcodes
+The subtitle of this document is: Using this for shortcodes
 
 ![](data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAZAAAADICAYAAADGFbfiAAAG/UlEQVR4nO3cv5JMWwPG4fbVSbkBMok/OSIRIhIyEjIRGQkREhkSGQkZCRESGS6AaCLcABfg1NtVa6qn9cz0vMU3faqep2pq7Ond3Xsn69drr97+WVtb+zUBgB36306fAAAhIABUBASAioAAUBEQACoCAkBFQACoCAgAFQEBoCIgAFQEBICKgABQERAAKgICQEVAAKgICAAVAQGgIiAAVAQEgIqAAFAREAAqAgJARUAAqAgIABUBAaAiIABUBASAioAAUBEQACoCAkBFQACoCAgAFQEBoCIgAFQEBICKgABQERAAKgICQEVAAKgICAAVAQGgIiAAVAQEgIqAAFAREAAqAgJARUAAqAgIABUBAaAiIABUBASAioAAUBEQACoCAkBFQACoCAgAFQEBoCIgAFQEBICKgABQERAAKgICQEVAAKgICAAVAQGgIiAAVAQEgIqAAFAREAAqAgJARUAAqAgIABUBAaAiIABUBASAioAAUBEQACoCAkBFQACoCAgAFQEBoCIgAFQEBICKgABQERAAKgICQEVAWGmfP3+e/PjxY+Fj3759mz6+nY8fP05W6bhn98k5bGXZc4TdICCsrAyc586dWziA3r17d/rz4sWLTffJY2fPnp18+PBhcvLkyen23/bw4cPJ1atXJ2/fvp1cvHhxcunSpd9Cku0cc44n53Djxo2Fr7XMOcJu2rO2tvZrV48AFsggm8H/+/fvk2fPnk1OnDix/tiDBw+ms4rnz5+vb797927y6tWr9X0SjQze79+/nxw4cOC37b8hx5FwvH79ev0cEq6jR49Oz2FIDE6dOjW5fv36dDvnefr06fXtZc8RdpsZCCvp5s2bkyNHjvz29wzK+ZSfAXe4cOHC9NN5Bu/h0aNHk+PHj6/HIgE6fPjw9Ll/S95/375969v5d84h8Roym8ix5phnjz/HNWYqy54j7LZ/dvsAYN6TJ08mx44dmw6k8wPm2E4MhhGJPJZBN+sGGbSvXbu24bnZb6sBOM/59OnT+nZmCQnAbHTOnz+/6Qzm1q1b285u8v579+7dsN84l8w4cvzLnCOsAjMQVkoG/wykV65c2XJBfH52ksF2LEiP3/ODefZJlDZbuM5rZnDP5aLsM94jMXvz5s3091aByCxn9vG815cvXzbMNnL8i2ZWMdY4ljlHWAUCwspduson+c2MAXT2UtHYHgNvBu3Yv3//lq8xL6+RcOX9x6WmyAzk8ePHG9Zhlp1J5Rhmz2fRN7NGKMZjy5wjrAKXsFi5S1ftIndmD39CIpJLRYlZ1lGyvdNjSoDyGlkEnw/BvPH4dvv9yXOEP8EMhJWQT935pL9nz57p7/yM9YiXL19Onj59Ov33VgP5+CQ/u3awyDIxuH///uTr16/r6xI7jUdiuCgeiwIwu8i+3fFtdvkLdoOAsBIyaF6+fHny69evDT/D+PeIw/w9ERnox8A7fs9f7slXgucXsDeTy0nZb6fffFoUj8RxXJ7KZbCfP38uFcCtzhFWgYCwMnIfxOxPLh+Nbz6NRfUxG0gMhrFmMB7LIJtBeHafsTZy5syZbY8jg31u4EsEsgCeG/2WWbzOgH/nzp3pesnszCOzqbGdY5y/Sz3HlbCN813mHGEVCAj/yZnKuKQ1PvVn8J0dXBOgzBzGQJ3LRLkkNf/V3kVyw2H2y6CfBfAM7lkP2c69e/emNw1m4M9sIT+5/DZ7B3yClIX12b9lnwRyRGbZc4Td5k50VlIG8fFJPQNqBvTxddj8LbOCrJdkcM+n8/lP/ZFLSRmcM+jma7hZ19hqDSGDdGYLeb28XyKUYxj/Hcn8ccw7ePDgwr9n4B93lEdeM8efy1mZfRw6dGhy+/btDc9Z9hxhNwkI/1njno7tFpYz+9jpV3D/HxKSRGmrKCx7jrAbBASAijUQACoCAkBFQACoCAgAFQEBoCIgAFQEBICKgABQERAAKgICQEVAAKgICAAVAQGgIiAAVAQEgIqAAFAREAAqAgJARUAAqAgIABUBAaAiIABUBASAioAAUBEQACoCAkBFQACoCAgAFQEBoCIgAFQEBICKgABQERAAKgICQEVAAKgICAAVAQGgIiAAVAQEgIqAAFAREAAqAgJARUAAqAgIABUBAaAiIABUBASAioAAUBEQACoCAkBFQACoCAgAFQEBoCIgAFQEBICKgABQERAAKgICQEVAAKgICAAVAQGgIiAAVAQEgIqAAFAREAAqAgJARUAAqAgIABUBAaAiIABUBASAioAAUBEQACoCAkBFQACoCAgAFQEBoCIgAFQEBICKgABQERAAKgICQEVAAKgICAAVAQGgIiAAVAQEgIqAAFAREAAqAgJARUAAqAgIABUBAaAiIABUBASAioAAUBEQACoCAsCk8S9FEYEXClCavAAAAABJRU5ErkJggg==)
 
@@ -169,9 +171,10 @@ Here we define a plot.
 
 #### Note the following plot
 
-![Scatter chart of values 1 to 3 against their indices 1 to 3. The three
-points lie on an ascending
-diagonal.](quarto-features_files/figure-html/a-cell-1.png)
+![Scatter plot of values 1 through 3 against their indices, labeled
+Index on the horizontal axis and c(1, 2, 3) on the vertical axis. The
+three points lie on a rising diagonal, with each value equal to its
+index.](quarto-features_files/figure-html/a-cell-1.png)
 
 ### Another example
 
@@ -206,7 +209,7 @@ Figure 1: Cute puppies ([Figure 1 (a)](#fig-pitbull) and [Figure 1
 
 Unable to execute JavaScript.
 
-Figure 2: The video title is *CERN: The Journey of Discovery*.
+Figure 2: The video is titled “CERN: The Journey of Discovery.”
 
 See [Figure 2](#fig-cern).
 
@@ -217,14 +220,15 @@ Articles* 59 (10): 1–23. <https://doi.org/10.18637/jss.v059.i10>.
 
 [^1]: Here is the footnote.
 
-[^2]: Here’s one with multiple blocks.
+[^2]: Here is one with multiple blocks.
 
     Subsequent paragraphs are indented to show that they belong to the
     previous footnote.
 
         { some.code }
 
-    The whole paragraph can be indented or just the first line. In this
+    You can indent the whole paragraph or just the first line. In this
     way, multi-paragraph footnotes work like multi-paragraph list items.
 
-[^3]: This footnote uses a separate definition.
+[^3]: This footnote uses an identifier and places its text below the
+    reference.

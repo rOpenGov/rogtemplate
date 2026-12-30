@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
 <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-<title>Testing syntax highlighting • rogtemplate</title>
+<title>Syntax highlighting • rogtemplate</title>
 <!-- favicons --><link rel="icon" type="image/png" sizes="96x96" href="../../favicon-96x96.png">
 <link rel="icon" type="”image/svg+xml”" href="../../favicon.svg">
 <link rel="apple-touch-icon" sizes="180x180" href="../../apple-touch-icon.png">
@@ -16,7 +16,7 @@
 <script src="../../deps/bootstrap-5.3.8/bootstrap.bundle.min.js"></script><link href="../../deps/B612_Mono-0.5.0/font.css" rel="stylesheet">
 <link href="../../deps/font-awesome-6.5.2/css/all.min.css" rel="stylesheet">
 <link href="../../deps/font-awesome-6.5.2/css/v4-shims.min.css" rel="stylesheet">
-<script src="../../deps/headroom-0.11.0/headroom.min.js"></script><script src="../../deps/headroom-0.11.0/jQuery.headroom.min.js"></script><script src="../../deps/bootstrap-toc-1.0.1/bootstrap-toc.min.js"></script><script src="../../deps/clipboard.js-2.0.11/clipboard.min.js"></script><script src="../../deps/search-1.0.0/autocomplete.jquery.min.js"></script><script src="../../deps/search-1.0.0/fuse.min.js"></script><script src="../../deps/search-1.0.0/mark.min.js"></script><!-- pkgdown --><script src="../../pkgdown.js"></script><meta property="og:title" content="Testing syntax highlighting">
+<script src="../../deps/headroom-0.11.0/headroom.min.js"></script><script src="../../deps/headroom-0.11.0/jQuery.headroom.min.js"></script><script src="../../deps/bootstrap-toc-1.0.1/bootstrap-toc.min.js"></script><script src="../../deps/clipboard.js-2.0.11/clipboard.min.js"></script><script src="../../deps/search-1.0.0/autocomplete.jquery.min.js"></script><script src="../../deps/search-1.0.0/fuse.min.js"></script><script src="../../deps/search-1.0.0/mark.min.js"></script><!-- pkgdown --><script src="../../pkgdown.js"></script><meta property="og:title" content="Syntax highlighting">
 <meta name="description" content="Check how **pkgdown** highlights **R** code blocks and inline syntax.">
 <meta property="og:description" content="Check how **pkgdown** highlights **R** code blocks and inline syntax.">
 <meta property="og:image" content="https://ropengov.github.io/rogtemplate/logo.png">
@@ -47,21 +47,25 @@
   <button class="nav-link dropdown-toggle" type="button" id="dropdown-articles" data-bs-toggle="dropdown" aria-expanded="false" aria-haspopup="true">Articles</button>
   <ul class="dropdown-menu" aria-labelledby="dropdown-articles">
 <li><hr class="dropdown-divider"></li>
-    <li><h6 class="dropdown-header" data-toc-skip>Dashboards</h6></li>
+    <li><h6 class="dropdown-header" data-toc-skip>rOpenGov</h6></li>
     <li><a class="dropdown-item" href="../../articles/downloads.html">Downloads of rOpenGov packages</a></li>
-    <li><hr class="dropdown-divider"></li>
-    <li><h6 class="dropdown-header" data-toc-skip>Precomputed</h6></li>
-    <li><a class="dropdown-item" href="../../articles/precompute-quarto.html">Precomputed Quarto vignette</a></li>
-    <li><a class="dropdown-item" href="../../articles/precompute.html">Precomputed R Markdown vignette</a></li>
-    <li><hr class="dropdown-divider"></li>
-    <li><h6 class="dropdown-header" data-toc-skip>Navigation</h6></li>
-    <li><a class="dropdown-item" href="../../articles/menu/ggplot2.html">ggplot2 example</a></li>
-    <li><a class="dropdown-item" href="../../articles/menu/highlight.html">Testing syntax highlighting</a></li>
     <li><hr class="dropdown-divider"></li>
     <li><h6 class="dropdown-header" data-toc-skip>Quarto</h6></li>
     <li><a class="dropdown-item" href="../../articles/test-quarto.html">Quarto vignettes</a></li>
     <li><a class="dropdown-item" href="../../articles/test/quarto-features.html">Quarto features</a></li>
+    <li><hr class="dropdown-divider"></li>
+    <li><h6 class="dropdown-header" data-toc-skip>Interactive</h6></li>
     <li><a class="dropdown-item" href="../../articles/test/leaflet.html">Leaflet example</a></li>
+    <li><a class="dropdown-item" href="../../articles/test/reactable.html">Reactable example</a></li>
+    <li><a class="dropdown-item" href="../../articles/test/widgets.html">HTML widgets</a></li>
+    <li><hr class="dropdown-divider"></li>
+    <li><h6 class="dropdown-header" data-toc-skip>Navigation</h6></li>
+    <li><a class="dropdown-item" href="../../articles/menu/ggplot2.html">ggplot2 example</a></li>
+    <li><a class="dropdown-item" href="../../articles/menu/highlight.html">Syntax highlighting</a></li>
+    <li><hr class="dropdown-divider"></li>
+    <li><h6 class="dropdown-header" data-toc-skip>Precomputed</h6></li>
+    <li><a class="dropdown-item" href="../../articles/precompute-quarto.html">Precomputed Quarto vignette</a></li>
+    <li><a class="dropdown-item" href="../../articles/precompute.html">Precomputed R Markdown vignette</a></li>
     <li><hr class="dropdown-divider"></li>
     <li><a class="dropdown-item" href="../../articles/index.html">More articles...</a></li>
   </ul>
@@ -101,7 +105,7 @@
 
 <div class="row">
   <main id="main" class="col-md-9"><div class="page-header">
-      <img src="../../logo.png" class="logo" alt=""><h1>Testing syntax highlighting</h1>
+      <img src="../../logo.png" class="logo" alt=""><h1>Syntax highlighting</h1>
             
       
       <small class="dont-index">Source: <a href="https://github.com/rOpenGov/rogtemplate/blob/main/vignettes/menu/highlight.Rmd" class="external-link"><code>vignettes/menu/highlight.Rmd</code></a></small>
@@ -116,12 +120,10 @@ code:</p>
 <code class="sourceCode R"><span><span class="kw"><a href="https://rdrr.io/r/base/library.html" class="external-link">library</a></span><span class="op">(</span><span class="st"><a href="https://yihui.org/knitr/" class="external-link">"knitr"</a></span><span class="op">)</span></span>
 <span><span class="kw"><a href="https://rdrr.io/r/base/library.html" class="external-link">library</a></span><span class="op">(</span><span class="st"><a href="https://github.com/rstudio/rmarkdown" class="external-link">"rmarkdown"</a></span><span class="op">)</span></span>
 <span></span>
-<span></span>
 <span><span class="kw"><a href="https://rdrr.io/r/base/library.html" class="external-link">library</a></span><span class="op">(</span><span class="va"><a href="https://r-spatial.github.io/sf/" class="external-link">sf</a></span><span class="op">)</span></span>
 <span><span class="kw"><a href="https://rdrr.io/r/base/library.html" class="external-link">library</a></span><span class="op">(</span><span class="va"><a href="https://jeroen.r-universe.dev/jsonlite" class="external-link">jsonlite</a></span><span class="op">)</span></span>
 <span><span class="kw"><a href="https://rdrr.io/r/base/library.html" class="external-link">library</a></span><span class="op">(</span><span class="va"><a href="https://docs.ropensci.org/rnaturalearth/" class="external-link">rnaturalearth</a></span><span class="op">)</span></span>
 <span><span class="kw"><a href="https://rdrr.io/r/base/library.html" class="external-link">library</a></span><span class="op">(</span><span class="va"><a href="https://dplyr.tidyverse.org" class="external-link">dplyr</a></span><span class="op">)</span></span>
-<span></span>
 <span></span>
 <span><span class="va">df</span> <span class="op">&lt;-</span> <span class="fu"><a href="https://rdrr.io/pkg/jsonlite/man/fromJSON.html" class="external-link">fromJSON</a></span><span class="op">(</span><span class="st">"https://raw.githubusercontent.com/dieghernan/Country-Codes-and-International-Organizations/master/outputs/Countrycodesfull.json"</span><span class="op">)</span></span>
 <span><span class="co"># Identify the Commonwealth acronym.</span></span>
@@ -132,7 +134,6 @@ code:</p>
 <span>  <span class="va">orgsdb</span><span class="op">[</span><span class="fu"><a href="https://rdrr.io/r/base/grep.html" class="external-link">grep</a></span><span class="op">(</span><span class="st">"Common"</span>, <span class="va">orgsdb</span><span class="op">$</span><span class="va">org_name</span>, fixed <span class="op">=</span> <span class="cn">TRUE</span><span class="op">)</span>, <span class="op">]</span>,</span>
 <span>  format <span class="op">=</span> <span class="st">"markdown"</span></span>
 <span><span class="op">)</span></span>
-<span></span>
 <span></span>
 <span><span class="va">ISO_memcol</span> <span class="op">&lt;-</span> <span class="kw">function</span><span class="op">(</span><span class="va">df</span>,</span>
 <span>                       <span class="va">orgtosearch</span><span class="op">)</span> <span class="op">{</span></span>
@@ -147,7 +148,6 @@ code:</p>
 <span><span class="op">}</span></span>
 <span><span class="va">df_org</span> <span class="op">&lt;-</span> <span class="fu">ISO_memcol</span><span class="op">(</span><span class="va">df</span>, <span class="st">"C"</span><span class="op">)</span></span>
 <span></span>
-<span></span>
 <span><span class="va">df_org</span> <span class="op">|&gt;</span></span>
 <span>  <span class="fu"><a href="https://dplyr.tidyverse.org/reference/count.html" class="external-link">count</a></span><span class="op">(</span><span class="va">C</span><span class="op">)</span> <span class="op">|&gt;</span></span>
 <span>  <span class="fu"><a href="https://rdrr.io/pkg/knitr/man/kable.html" class="external-link">kable</a></span><span class="op">(</span>format <span class="op">=</span> <span class="st">"markdown"</span><span class="op">)</span></span>
@@ -161,7 +161,6 @@ code:</p>
 <span>  <span class="op">)</span> <span class="op">|&gt;</span></span>
 <span>  <span class="fu"><a href="https://rdrr.io/r/utils/head.html" class="external-link">head</a></span><span class="op">(</span><span class="op">)</span> <span class="op">|&gt;</span></span>
 <span>  <span class="fu"><a href="https://rdrr.io/pkg/knitr/man/kable.html" class="external-link">kable</a></span><span class="op">(</span>format <span class="op">=</span> <span class="st">"markdown"</span><span class="op">)</span></span>
-<span></span>
 <span></span>
 <span><span class="va">testmap</span> <span class="op">&lt;-</span> <span class="fu">ne_countries</span><span class="op">(</span><span class="fl">50</span>,</span>
 <span>  <span class="st">"countries"</span>,</span>
@@ -187,7 +186,6 @@ code:</p>
 <span>  <span class="op">)</span></span>
 <span><span class="va">tiny</span> <span class="op">&lt;-</span> <span class="fu"><a href="https://dplyr.tidyverse.org/reference/mutate-joins.html" class="external-link">left_join</a></span><span class="op">(</span><span class="va">tiny</span>, <span class="va">ISOCommon</span><span class="op">)</span></span>
 <span><span class="va">tiny</span><span class="op">$</span><span class="va">C</span> <span class="op">&lt;-</span> <span class="fu"><a href="https://dplyr.tidyverse.org/reference/coalesce.html" class="external-link">coalesce</a></span><span class="op">(</span><span class="va">tiny</span><span class="op">$</span><span class="va">C</span>, <span class="va">tiny</span><span class="op">$</span><span class="va">C_sov</span><span class="op">)</span></span>
-<span></span>
 <span></span>
 <span><span class="co"># Project the map.</span></span>
 <span><span class="va">testmap_rob</span> <span class="op">&lt;-</span> <span class="fu"><a href="https://r-spatial.github.io/sf/reference/st_transform.html" class="external-link">st_transform</a></span><span class="op">(</span><span class="va">testmap</span>, <span class="st">"+proj=robin"</span><span class="op">)</span></span>
@@ -221,12 +219,10 @@ code:</p>
 <span>  add <span class="op">=</span> <span class="cn">TRUE</span></span>
 <span><span class="op">)</span></span>
 <span></span>
-<span><span class="va">testmap_rob_c</span> <span class="op">&lt;-</span> <span class="va">testmap_rob</span> <span class="op">|&gt;</span></span>
-<span>  <span class="fu"><a href="https://dplyr.tidyverse.org/reference/filter.html" class="external-link">filter</a></span><span class="op">(</span><span class="op">!</span><span class="fu"><a href="https://rdrr.io/r/base/NA.html" class="external-link">is.na</a></span><span class="op">(</span><span class="va">C</span><span class="op">)</span><span class="op">)</span> <span class="op">|&gt;</span></span>
-<span>  <span class="fu"><a href="https://r-spatial.github.io/sf/reference/st_geometry.html" class="external-link">st_geometry</a></span><span class="op">(</span><span class="op">)</span></span>
-<span></span>
+<span><span class="va">testmap_members</span> <span class="op">&lt;-</span> <span class="va">testmap_rob</span> <span class="op">|&gt;</span></span>
+<span>  <span class="fu"><a href="https://dplyr.tidyverse.org/reference/filter.html" class="external-link">filter</a></span><span class="op">(</span><span class="op">!</span><span class="fu"><a href="https://rdrr.io/r/base/NA.html" class="external-link">is.na</a></span><span class="op">(</span><span class="va">C</span><span class="op">)</span><span class="op">)</span></span>
 <span><span class="fu"><a href="https://rdrr.io/r/graphics/plot.default.html" class="external-link">plot</a></span><span class="op">(</span></span>
-<span>  <span class="va">testmap_rob_c</span>,</span>
+<span>  <span class="fu"><a href="https://r-spatial.github.io/sf/reference/st_geometry.html" class="external-link">st_geometry</a></span><span class="op">(</span><span class="va">testmap_members</span><span class="op">)</span>,</span>
 <span>  col <span class="op">=</span> <span class="st">"#346733"</span>,</span>
 <span>  border <span class="op">=</span> <span class="st">"#FFFFFF"</span>,</span>
 <span>  lwd <span class="op">=</span> <span class="fl">0.1</span>,</span>
@@ -242,26 +238,20 @@ code:</p>
 <span>  pch <span class="op">=</span> <span class="fl">21</span></span>
 <span><span class="op">)</span></span>
 <span><span class="co"># Add dependent tiny countries.</span></span>
-<span><span class="va">tiny_rob_dependent</span> <span class="op">&lt;-</span> <span class="va">tiny_rob</span> <span class="op">|&gt;</span></span>
-<span>  <span class="fu"><a href="https://dplyr.tidyverse.org/reference/filter.html" class="external-link">filter</a></span><span class="op">(</span><span class="op">!</span><span class="fu"><a href="https://rdrr.io/r/base/NA.html" class="external-link">is.na</a></span><span class="op">(</span><span class="va">C</span><span class="op">)</span><span class="op">)</span> <span class="op">|&gt;</span></span>
-<span>  <span class="fu"><a href="https://dplyr.tidyverse.org/reference/filter.html" class="external-link">filter</a></span><span class="op">(</span><span class="op">!</span><span class="fu"><a href="https://rdrr.io/r/base/NA.html" class="external-link">is.na</a></span><span class="op">(</span><span class="va">ISO_3166_3.sov</span><span class="op">)</span><span class="op">)</span> <span class="op">|&gt;</span></span>
-<span>  <span class="fu"><a href="https://r-spatial.github.io/sf/reference/st_geometry.html" class="external-link">st_geometry</a></span><span class="op">(</span><span class="op">)</span></span>
-<span></span>
+<span><span class="va">tiny_dependent</span> <span class="op">&lt;-</span> <span class="va">tiny_rob</span> <span class="op">|&gt;</span></span>
+<span>  <span class="fu"><a href="https://dplyr.tidyverse.org/reference/filter.html" class="external-link">filter</a></span><span class="op">(</span><span class="op">!</span><span class="fu"><a href="https://rdrr.io/r/base/NA.html" class="external-link">is.na</a></span><span class="op">(</span><span class="va">C</span><span class="op">)</span>, <span class="op">!</span><span class="fu"><a href="https://rdrr.io/r/base/NA.html" class="external-link">is.na</a></span><span class="op">(</span><span class="va">ISO_3166_3.sov</span><span class="op">)</span><span class="op">)</span></span>
 <span><span class="fu"><a href="https://rdrr.io/r/graphics/plot.default.html" class="external-link">plot</a></span><span class="op">(</span></span>
-<span>  <span class="va">tiny_rob_dependent</span>,</span>
+<span>  <span class="fu"><a href="https://r-spatial.github.io/sf/reference/st_geometry.html" class="external-link">st_geometry</a></span><span class="op">(</span><span class="va">tiny_dependent</span><span class="op">)</span>,</span>
 <span>  bg <span class="op">=</span> <span class="st">"#C6DEBD"</span>,</span>
 <span>  col <span class="op">=</span> <span class="st">"#000000"</span>,</span>
 <span>  pch <span class="op">=</span> <span class="fl">21</span>,</span>
 <span>  add <span class="op">=</span> <span class="cn">TRUE</span></span>
 <span><span class="op">)</span></span>
 <span><span class="co"># Add independent tiny countries.</span></span>
-<span><span class="va">tiny_rob_independent</span> <span class="op">&lt;-</span> <span class="va">tiny_rob</span> <span class="op">|&gt;</span></span>
-<span>  <span class="fu"><a href="https://dplyr.tidyverse.org/reference/filter.html" class="external-link">filter</a></span><span class="op">(</span><span class="op">!</span><span class="fu"><a href="https://rdrr.io/r/base/NA.html" class="external-link">is.na</a></span><span class="op">(</span><span class="va">C</span><span class="op">)</span><span class="op">)</span> <span class="op">|&gt;</span></span>
-<span>  <span class="fu"><a href="https://dplyr.tidyverse.org/reference/filter.html" class="external-link">filter</a></span><span class="op">(</span><span class="fu"><a href="https://rdrr.io/r/base/NA.html" class="external-link">is.na</a></span><span class="op">(</span><span class="va">ISO_3166_3.sov</span><span class="op">)</span><span class="op">)</span> <span class="op">|&gt;</span></span>
-<span>  <span class="fu"><a href="https://r-spatial.github.io/sf/reference/st_geometry.html" class="external-link">st_geometry</a></span><span class="op">(</span><span class="op">)</span></span>
-<span></span>
+<span><span class="va">tiny_independent</span> <span class="op">&lt;-</span> <span class="va">tiny_rob</span> <span class="op">|&gt;</span></span>
+<span>  <span class="fu"><a href="https://dplyr.tidyverse.org/reference/filter.html" class="external-link">filter</a></span><span class="op">(</span><span class="op">!</span><span class="fu"><a href="https://rdrr.io/r/base/NA.html" class="external-link">is.na</a></span><span class="op">(</span><span class="va">C</span><span class="op">)</span>, <span class="fu"><a href="https://rdrr.io/r/base/NA.html" class="external-link">is.na</a></span><span class="op">(</span><span class="va">ISO_3166_3.sov</span><span class="op">)</span><span class="op">)</span></span>
 <span><span class="fu"><a href="https://rdrr.io/r/graphics/plot.default.html" class="external-link">plot</a></span><span class="op">(</span></span>
-<span>  <span class="va">tiny_rob_independent</span>,</span>
+<span>  <span class="fu"><a href="https://r-spatial.github.io/sf/reference/st_geometry.html" class="external-link">st_geometry</a></span><span class="op">(</span><span class="va">tiny_independent</span><span class="op">)</span>,</span>
 <span>  bg <span class="op">=</span> <span class="st">"#346733"</span>,</span>
 <span>  col <span class="op">=</span> <span class="st">"#000000"</span>,</span>
 <span>  pch <span class="op">=</span> <span class="fl">21</span>,</span>

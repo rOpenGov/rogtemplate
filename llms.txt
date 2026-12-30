@@ -137,7 +137,7 @@ Learn about **rogtemplate**, its authors and related resources.
 
 # Articles
 
-### Dashboards
+### rOpenGov community
 
 Explore rOpenGov package downloads and dashboard rendering.
 
@@ -146,38 +146,38 @@ Explore rOpenGov package downloads and dashboard rendering.
 
   Explore CRAN download trends for rOpenGov packages.
 
-### Precomputed articles
+### Rendering examples
 
-Compare precomputed R Markdown and Quarto output.
+Compare how **pkgdown** displays lists, code and output on pages of
+different lengths.
 
-- [Precomputed Quarto
-  vignette](https://ropengov.github.io/rogtemplate/articles/precompute-quarto.md):
+- [Bullets](https://ropengov.github.io/rogtemplate/articles/test/bullets.md):
 
-  Check how **pkgdown** handles a precomputed **Quarto** vignette.
+  Check list rendering, spacing and nested bullet styles.
 
-- [Precomputed R Markdown
-  vignette](https://ropengov.github.io/rogtemplate/articles/precompute.md):
+- [Code](https://ropengov.github.io/rogtemplate/articles/test/code.md):
 
-  Check how **pkgdown** handles a precomputed **R Markdown** vignette.
+  Check code blocks, copy buttons and package code rendering.
 
-### Navigation examples
+- [Long table of
+  contents](https://ropengov.github.io/rogtemplate/articles/test/long-toc.md):
 
-Explore dropdown menus in the navigation bar.
+  Check navigation and layout behavior for long article tables of
+  contents.
 
-- [ggplot2
-  example](https://ropengov.github.io/rogtemplate/articles/menu/ggplot2.md):
+- [Output
+  rendering](https://ropengov.github.io/rogtemplate/articles/test/rendering.md):
 
-  Check how **pkgdown** renders **ggplot2** figures in article pages.
+  Check rendered output blocks, metadata display and article layout.
 
-- [Testing syntax
-  highlighting](https://ropengov.github.io/rogtemplate/articles/menu/highlight.md):
+- [A short
+  page](https://ropengov.github.io/rogtemplate/articles/test/short.md):
 
-  Check how **pkgdown** highlights **R** code blocks and inline syntax.
+  Check footer placement on short article pages.
 
-### Quarto examples
+### Quarto features
 
-Check how Quarto renders cross-references, citations, shortcodes and
-**leaflet** maps.
+Explore callouts, diagrams and equations in **Quarto** articles.
 
 - [Quarto
   vignettes](https://ropengov.github.io/rogtemplate/articles/test-quarto.md):
@@ -191,40 +191,16 @@ Check how Quarto renders cross-references, citations, shortcodes and
   Check **Quarto**-specific article features such as citations and
   shortcodes.
 
+### Interactive content
+
+Try interactive maps, tables and other HTML widgets.
+
 - [Leaflet
   example](https://ropengov.github.io/rogtemplate/articles/test/leaflet.md):
 
   Check how **pkgdown** styles **leaflet** widgets in articles.
 
-### R Markdown feature tests
-
-Check code rendering, layouts, tables and HTML widgets in **pkgdown**.
-
-- [Output
-  rendering](https://ropengov.github.io/rogtemplate/articles/test/rendering.md):
-
-  Check rendered output blocks, metadata display and article layout.
-
-- [Code](https://ropengov.github.io/rogtemplate/articles/test/code.md):
-
-  Check code blocks, copy buttons and package code rendering.
-
-- [Bullets](https://ropengov.github.io/rogtemplate/articles/test/bullets.md):
-
-  Check list rendering, spacing and nested bullet styles.
-
-- [A short
-  page](https://ropengov.github.io/rogtemplate/articles/test/short.md):
-
-  Check footer placement on short article pages.
-
-- [Long table of
-  contents](https://ropengov.github.io/rogtemplate/articles/test/long-toc.md):
-
-  Check navigation and layout behavior for long article tables of
-  contents.
-
-- [reactable
+- [Reactable
   example](https://ropengov.github.io/rogtemplate/articles/test/reactable.md):
 
   Check **reactable** widgets and table styling inside **pkgdown**
@@ -234,3 +210,31 @@ Check code rendering, layouts, tables and HTML widgets in **pkgdown**.
   widgets](https://ropengov.github.io/rogtemplate/articles/test/widgets.md):
 
   Check HTML widget rendering and layout inside **pkgdown** articles.
+
+### Navigation examples
+
+Explore how the navigation bar groups articles in a dropdown menu.
+
+- [ggplot2
+  example](https://ropengov.github.io/rogtemplate/articles/menu/ggplot2.md):
+
+  Check how **pkgdown** renders **ggplot2** figures in article pages.
+
+- [Syntax
+  highlighting](https://ropengov.github.io/rogtemplate/articles/menu/highlight.md):
+
+  Check how **pkgdown** highlights **R** code blocks and inline syntax.
+
+### Precomputed articles
+
+Compare precomputed output from **R Markdown** and **Quarto**.
+
+- [Precomputed Quarto
+  vignette](https://ropengov.github.io/rogtemplate/articles/precompute-quarto.md):
+
+  Check how **pkgdown** handles a precomputed **Quarto** vignette.
+
+- [Precomputed R Markdown
+  vignette](https://ropengov.github.io/rogtemplate/articles/precompute.md):
+
+  Check how **pkgdown** handles a precomputed **R Markdown** vignette.

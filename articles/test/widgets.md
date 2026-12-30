@@ -2,6 +2,6 @@
 
 ## Widgets
 
-Test spacing above the widget.
+Check the spacing above the widget.
 
-Test spacing below the widget.
+Check the spacing below the widget.

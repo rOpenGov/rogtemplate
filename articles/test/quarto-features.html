@@ -54,21 +54,25 @@
   <button class="nav-link dropdown-toggle" type="button" id="dropdown-articles" data-bs-toggle="dropdown" aria-expanded="false" aria-haspopup="true">Articles</button>
   <ul class="dropdown-menu" aria-labelledby="dropdown-articles">
 <li><hr class="dropdown-divider"></li>
-    <li><h6 class="dropdown-header" data-toc-skip>Dashboards</h6></li>
+    <li><h6 class="dropdown-header" data-toc-skip>rOpenGov</h6></li>
     <li><a class="dropdown-item" href="../../articles/downloads.html">Downloads of rOpenGov packages</a></li>
-    <li><hr class="dropdown-divider"></li>
-    <li><h6 class="dropdown-header" data-toc-skip>Precomputed</h6></li>
-    <li><a class="dropdown-item" href="../../articles/precompute-quarto.html">Precomputed Quarto vignette</a></li>
-    <li><a class="dropdown-item" href="../../articles/precompute.html">Precomputed R Markdown vignette</a></li>
-    <li><hr class="dropdown-divider"></li>
-    <li><h6 class="dropdown-header" data-toc-skip>Navigation</h6></li>
-    <li><a class="dropdown-item" href="../../articles/menu/ggplot2.html">ggplot2 example</a></li>
-    <li><a class="dropdown-item" href="../../articles/menu/highlight.html">Testing syntax highlighting</a></li>
     <li><hr class="dropdown-divider"></li>
     <li><h6 class="dropdown-header" data-toc-skip>Quarto</h6></li>
     <li><a class="dropdown-item" href="../../articles/test-quarto.html">Quarto vignettes</a></li>
     <li><a class="dropdown-item" href="../../articles/test/quarto-features.html">Quarto features</a></li>
+    <li><hr class="dropdown-divider"></li>
+    <li><h6 class="dropdown-header" data-toc-skip>Interactive</h6></li>
     <li><a class="dropdown-item" href="../../articles/test/leaflet.html">Leaflet example</a></li>
+    <li><a class="dropdown-item" href="../../articles/test/reactable.html">Reactable example</a></li>
+    <li><a class="dropdown-item" href="../../articles/test/widgets.html">HTML widgets</a></li>
+    <li><hr class="dropdown-divider"></li>
+    <li><h6 class="dropdown-header" data-toc-skip>Navigation</h6></li>
+    <li><a class="dropdown-item" href="../../articles/menu/ggplot2.html">ggplot2 example</a></li>
+    <li><a class="dropdown-item" href="../../articles/menu/highlight.html">Syntax highlighting</a></li>
+    <li><hr class="dropdown-divider"></li>
+    <li><h6 class="dropdown-header" data-toc-skip>Precomputed</h6></li>
+    <li><a class="dropdown-item" href="../../articles/precompute-quarto.html">Precomputed Quarto vignette</a></li>
+    <li><a class="dropdown-item" href="../../articles/precompute.html">Precomputed R Markdown vignette</a></li>
     <li><hr class="dropdown-divider"></li>
     <li><a class="dropdown-item" href="../../articles/index.html">More articles...</a></li>
   </ul>
@@ -136,7 +140,7 @@
 <dl class="code-annotation-container-grid">
 <dt data-target-cell="annotated-cell-1" data-target-annotation="1">1</dt>
 <dd>
-<span data-code-cell="annotated-cell-1" data-code-lines="3" data-code-annotation="1">Start with <code>penguins</code>.</span>
+<span data-code-cell="annotated-cell-1" data-code-lines="3" data-code-annotation="1">Take <code>penguins</code>.</span>
 </dd>
 <dt data-target-cell="annotated-cell-1" data-target-annotation="2">2</dt>
 <dd>
@@ -154,6 +158,7 @@
 </div>
 </section><section class="level2"><h2 id="callout-blocks">Callout blocks<a class="anchor" aria-label="anchor" href="#callout-blocks"></a>
 </h2>
+<p>These examples use hand-written HTML to check the template styles. They do not rely on <strong>Quarto</strong> converting native callout syntax.</p>
 <div class="callout callout-style-default callout-note callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container"><i class="callout-icon"></i></div>
@@ -169,7 +174,7 @@
 <div class="callout-title-container flex-fill">Warning</div>
 </div>
 <div class="callout-body-container callout-body">
-<p>Callouts provide a simple way to draw attention to content, such as this warning.</p>
+<p>Callouts draw attention to important information, as in this warning.</p>
 </div>
 </div>
 <div class="callout callout-style-default callout-important callout-titled">
@@ -178,7 +183,7 @@
 <div class="callout-title-container flex-fill">Important</div>
 </div>
 <div class="callout-body-container callout-body">
-<p>The callout type provides the expected heading, such as Note, Warning, Important, Tip or Caution.</p>
+<p>The HTML heading matches the callout type: Note, Warning, Important, Tip or Caution.</p>
 </div>
 </div>
 <div class="callout callout-style-default callout-tip callout-titled">
@@ -187,7 +192,7 @@
 <div class="callout-title-container flex-fill">Tip with title</div>
 </div>
 <div class="callout-body-container callout-body">
-<p>This is an example of a callout with a title. Providing a callout heading is optional.</p>
+<p>This HTML callout uses a custom heading. A callout can also omit the heading.</p>
 </div>
 </div>
 <div class="callout callout-style-default callout-caution callout-titled">
@@ -239,8 +244,8 @@
 </h2>
 <div class="cell">
 <div class="cell-output-display">
-<div class="visual_diff html-widget html-fill-item" id="htmlwidget-5f733d0245ba4e7c088b" style="width:100%;height:auto;"></div>
-<script type="application/json" data-for="htmlwidget-5f733d0245ba4e7c088b">{"x":{"old":"a\nb\nc\nd\ne\nf\ng\nh\ni\nj\nk\nl\nm\nn\no\np\nq\nr\ns\nt\nu\nv\nw\nx\ny\nz\n","new":"a\nb\nc\nd\ne\nf\ng\nh\ni\nl\nm\nn\no\np\nq\nr\ns\nt\nu\nv\nw\nx\ny\nz\n","filename":"a.txt","typediff":"text"},"evals":[],"jsHooks":[]}</script>
+<div class="visual_diff html-widget html-fill-item" id="htmlwidget-7d2b0f6edf9ad87d3ab6" style="width:100%;height:auto;"></div>
+<script type="application/json" data-for="htmlwidget-7d2b0f6edf9ad87d3ab6">{"x":{"old":"a\nb\nc\nd\ne\nf\ng\nh\ni\nj\nk\nl\nm\nn\no\np\nq\nr\ns\nt\nu\nv\nw\nx\ny\nz\n","new":"a\nb\nc\nd\ne\nf\ng\nh\ni\nl\nm\nn\no\np\nq\nr\ns\nt\nu\nv\nw\nx\ny\nz\n","filename":"a.txt","typediff":"text"},"evals":[],"jsHooks":[]}</script>
 </div>
 </div>
 </section><section class="level2"><h2 id="keyboard">Keyboard<a class="anchor" aria-label="anchor" href="#keyboard"></a>
@@ -252,18 +257,18 @@
 </h2>
 <ul>
 <li>
-<p>Item 2</p>
-<p>Continued (indent 4 spaces)</p>
+<p>Item 2.</p>
+<p>This continuation is indented by four spaces.</p>
 </li>
 </ul>
 <p>Another example.</p>
 <ol type="1">
-<li><p>Ordered list</p></li>
+<li><p>Ordered list.</p></li>
 <li>
-<p>Item 2</p>
+<p>Item 2.</p>
 <div class="sourceCode" id="cb2"><pre class="sourceCode python"><code class="sourceCode python"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">"Hello, World!"</span>)</span></code></pre></div>
 <ol type="A">
-<li>Sub-sub-item 1</li>
+<li>Sub-sub-item 1.</li>
 </ol>
 </li>
 </ol>
@@ -276,16 +281,16 @@
 <dl>
 <dt>Term</dt>
 <dd>
-<p>Definition</p>
+<p>Definition.</p>
 </dd>
 </dl></section><section class="level2"><h2 id="footnotes">Footnotes<a class="anchor" aria-label="anchor" href="#footnotes"></a>
 </h2>
-<p>Here is a footnote reference<a class="footnote-ref" role="doc-noteref" tabindex="0" data-bs-toggle="popover" data-bs-content="&lt;p&gt;Here is the footnote.&lt;/p&gt;"><sup>1</sup></a> and another.<a class="footnote-ref" role="doc-noteref" tabindex="0" data-bs-toggle="popover" data-bs-content="&lt;p&gt;Here’s one with multiple blocks.&lt;/p&gt;
+<p>Here is a footnote reference<a class="footnote-ref" role="doc-noteref" tabindex="0" data-bs-toggle="popover" data-bs-content="&lt;p&gt;Here is the footnote.&lt;/p&gt;"><sup>1</sup></a> and another.<a class="footnote-ref" role="doc-noteref" tabindex="0" data-bs-toggle="popover" data-bs-content="&lt;p&gt;Here is one with multiple blocks.&lt;/p&gt;
 &lt;p&gt;Subsequent paragraphs are indented to show that they belong to the previous footnote.&lt;/p&gt;
 &lt;pre&gt;&lt;code&gt;&lt;span&gt;&lt;span class=&quot;op&quot;&gt;{&lt;/span&gt; &lt;span class=&quot;va&quot;&gt;some.code&lt;/span&gt; &lt;span class=&quot;op&quot;&gt;}&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;The whole paragraph can be indented or just the first line. In this way, multi-paragraph footnotes work like multi-paragraph list items.&lt;/p&gt;"><sup>2</sup></a></p>
+&lt;p&gt;You can indent the whole paragraph or just the first line. In this way, multi-paragraph footnotes work like multi-paragraph list items.&lt;/p&gt;"><sup>2</sup></a></p>
 <p>This paragraph is not part of the footnote because it is not indented.</p>
-<p>Here is another numbered footnote.<a class="footnote-ref" role="doc-noteref" tabindex="0" data-bs-toggle="popover" data-bs-content="&lt;p&gt;This footnote uses a separate definition.&lt;/p&gt;"><sup>3</sup></a></p>
+<p>Here is another footnote reference.<a class="footnote-ref" role="doc-noteref" tabindex="0" data-bs-toggle="popover" data-bs-content="&lt;p&gt;This footnote uses an identifier and places its text below the reference.&lt;/p&gt;"><sup>3</sup></a></p>
 </section><section class="level2"><h2 id="equations">Equations<a class="anchor" aria-label="anchor" href="#equations"></a>
 </h2>
 <p>Inline math: <span class="math inline">E = mc^{2}</span>.</p>
@@ -293,7 +298,7 @@
 <p><span class="math display">E = mc^{2}</span></p>
 </section><section class="level2"><h2 id="other-blocks">Other blocks<a class="anchor" aria-label="anchor" href="#other-blocks"></a>
 </h2>
-<div class="line-block">Line Block<br>
+<div class="line-block">Line block<br>
   Spaces and newlines<br>
   are preserved</div>
 <p><span class="smallcaps">This text is smallcaps</span></p>
@@ -303,7 +308,7 @@
 <p>Em dash: —</p>
 </section><section class="level2"><h2 id="shortcodes">Shortcodes<a class="anchor" aria-label="anchor" href="#shortcodes"></a>
 </h2>
-<p>The subtitle of this document is as follows: Using this for shortcodes</p>
+<p>The subtitle of this document is: Using this for shortcodes</p>
 <p><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAZAAAADICAYAAADGFbfiAAAG/UlEQVR4nO3cv5JMWwPG4fbVSbkBMok/OSIRIhIyEjIRGQkREhkSGQkZCRESGS6AaCLcABfg1NtVa6qn9cz0vMU3faqep2pq7Ond3Xsn69drr97+WVtb+zUBgB36306fAAAhIABUBASAioAAUBEQACoCAkBFQACoCAgAFQEBoCIgAFQEBICKgABQERAAKgICQEVAAKgICAAVAQGgIiAAVAQEgIqAAFAREAAqAgJARUAAqAgIABUBAaAiIABUBASAioAAUBEQACoCAkBFQACoCAgAFQEBoCIgAFQEBICKgABQERAAKgICQEVAAKgICAAVAQGgIiAAVAQEgIqAAFAREAAqAgJARUAAqAgIABUBAaAiIABUBASAioAAUBEQACoCAkBFQACoCAgAFQEBoCIgAFQEBICKgABQERAAKgICQEVAAKgICAAVAQGgIiAAVAQEgIqAAFAREAAqAgJARUAAqAgIABUBAaAiIABUBASAioAAUBEQACoCAkBFQACoCAgAFQEBoCIgAFQEBICKgABQERAAKgICQEVAWGmfP3+e/PjxY+Fj3759mz6+nY8fP05W6bhn98k5bGXZc4TdICCsrAyc586dWziA3r17d/rz4sWLTffJY2fPnp18+PBhcvLkyen23/bw4cPJ1atXJ2/fvp1cvHhxcunSpd9Cku0cc44n53Djxo2Fr7XMOcJu2rO2tvZrV48AFsggm8H/+/fvk2fPnk1OnDix/tiDBw+ms4rnz5+vb797927y6tWr9X0SjQze79+/nxw4cOC37b8hx5FwvH79ev0cEq6jR49Oz2FIDE6dOjW5fv36dDvnefr06fXtZc8RdpsZCCvp5s2bkyNHjvz29wzK+ZSfAXe4cOHC9NN5Bu/h0aNHk+PHj6/HIgE6fPjw9Ll/S95/375969v5d84h8Roym8ix5phnjz/HNWYqy54j7LZ/dvsAYN6TJ08mx44dmw6k8wPm2E4MhhGJPJZBN+sGGbSvXbu24bnZb6sBOM/59OnT+nZmCQnAbHTOnz+/6Qzm1q1b285u8v579+7dsN84l8w4cvzLnCOsAjMQVkoG/wykV65c2XJBfH52ksF2LEiP3/ODefZJlDZbuM5rZnDP5aLsM94jMXvz5s3091aByCxn9vG815cvXzbMNnL8i2ZWMdY4ljlHWAUCwspduson+c2MAXT2UtHYHgNvBu3Yv3//lq8xL6+RcOX9x6WmyAzk8ePHG9Zhlp1J5Rhmz2fRN7NGKMZjy5wjrAKXsFi5S1ftIndmD39CIpJLRYlZ1lGyvdNjSoDyGlkEnw/BvPH4dvv9yXOEP8EMhJWQT935pL9nz57p7/yM9YiXL19Onj59Ov33VgP5+CQ/u3awyDIxuH///uTr16/r6xI7jUdiuCgeiwIwu8i+3fFtdvkLdoOAsBIyaF6+fHny69evDT/D+PeIw/w9ERnox8A7fs9f7slXgucXsDeTy0nZb6fffFoUj8RxXJ7KZbCfP38uFcCtzhFWgYCwMnIfxOxPLh+Nbz6NRfUxG0gMhrFmMB7LIJtBeHafsTZy5syZbY8jg31u4EsEsgCeG/2WWbzOgH/nzp3pesnszCOzqbGdY5y/Sz3HlbCN813mHGEVCAj/yZnKuKQ1PvVn8J0dXBOgzBzGQJ3LRLkkNf/V3kVyw2H2y6CfBfAM7lkP2c69e/emNw1m4M9sIT+5/DZ7B3yClIX12b9lnwRyRGbZc4Td5k50VlIG8fFJPQNqBvTxddj8LbOCrJdkcM+n8/lP/ZFLSRmcM+jma7hZ19hqDSGDdGYLeb28XyKUYxj/Hcn8ccw7ePDgwr9n4B93lEdeM8efy1mZfRw6dGhy+/btDc9Z9hxhNwkI/1njno7tFpYz+9jpV3D/HxKSRGmrKCx7jrAbBASAijUQACoCAkBFQACoCAgAFQEBoCIgAFQEBICKgABQERAAKgICQEVAAKgICAAVAQGgIiAAVAQEgIqAAFAREAAqAgJARUAAqAgIABUBAaAiIABUBASAioAAUBEQACoCAkBFQACoCAgAFQEBoCIgAFQEBICKgABQERAAKgICQEVAAKgICAAVAQGgIiAAVAQEgIqAAFAREAAqAgJARUAAqAgIABUBAaAiIABUBASAioAAUBEQACoCAkBFQACoCAgAFQEBoCIgAFQEBICKgABQERAAKgICQEVAAKgICAAVAQGgIiAAVAQEgIqAAFAREAAqAgJARUAAqAgIABUBAaAiIABUBASAioAAUBEQACoCAkBFQACoCAgAFQEBoCIgAFQEBICKgABQERAAKgICQEVAAKgICAAVAQGgIiAAVAQEgIqAAFAREAAqAgJARUAAqAgIABUBAaAiIABUBASAioAAUBEQACoCAsCk8S9FEYEXClCavAAAAABJRU5ErkJggg=="></p>
 <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis sagittis posuere ligula sit amet lacinia. Duis dignissim pellentesque magna, rhoncus congue sapien finibus mollis. Ut eu sem laoreet, vehicula ipsum in, convallis erat. Vestibulum magna sem, blandit pulvinar augue sit amet, auctor malesuada sapien. Nullam faucibus leo eget eros hendrerit, non laoreet ipsum lacinia. Curabitur cursus diam elit, non tempus ante volutpat a. Quisque hendrerit blandit purus non fringilla. Integer sit amet elit viverra ante dapibus semper. Vestibulum viverra rutrum enim, at luctus enim posuere eu. Orci varius natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus.</p>
 <section class="level3"><h3 id="a-section">A section<a class="anchor" aria-label="anchor" href="#a-section"></a>
@@ -315,7 +320,7 @@
 <div class="cell">
 <div class="cell-output-display">
 <div>
-<figure><p><img src="quarto-features_files/figure-html/a-cell-1.png" alt="Scatter chart of values 1 to 3 against their indices 1 to 3. The three points lie on an ascending diagonal." width="672"></p>
+<figure><p><img src="quarto-features_files/figure-html/a-cell-1.png" alt="Scatter plot of values 1 through 3 against their indices, labeled Index on the horizontal axis and c(1, 2, 3) on the vertical axis. The three points lie on a rising diagonal, with each value equal to its index." width="672"></p>
 </figure>
 </div>
 </div>
@@ -375,7 +380,7 @@ Figure 1: Cute puppies (<a href="#fig-pitbull" class="quarto-xref">Figure 1 (a
 <div class="quarto-video ratio ratio-16x9"><iframe data-external="1" src="https://www.youtube.com/embed/wo9vZccmqwc" title="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen=""></iframe></div>
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-cern-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figure 2: The video title is <em>CERN: The Journey of Discovery</em>.
+Figure 2: The video is titled “CERN: The Journey of Discovery.”
 </figcaption></figure>
 </div>
 <p>See <a href="#fig-cern" class="quarto-xref">Figure 2</a>.</p>

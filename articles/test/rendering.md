@@ -13,9 +13,10 @@ This paragraph checks footnote rendering.[^1]
 plot(1:10)
 ```
 
-![Scatter chart of values 1 to 10 against their indices 1 to 10. The ten
-points lie on an ascending
-diagonal.](rendering_files/figure-html/unnamed-chunk-2-1.png)
+![Scatter plot of values 1 through 10 against their indices, labeled
+Index on the horizontal axis and 1:10 on the vertical axis. All 10
+points lie on a rising diagonal, with each value equal to its
+index.](rendering_files/figure-html/unnamed-chunk-2-1.png)
 
 ## External files
 
@@ -32,9 +33,9 @@ fat.](bacon.jpg)
 Close-up of uncooked bacon slices with alternating bands of meat and
 fat.
 
-## Details tag
+## Details element
 
-This should only be shown when required
+This text is shown when the details element is expanded.
 
 Multiple paragraphs
 
@@ -127,7 +128,7 @@ mean(a + 1)
 mean(a + 1)
 ```
 
-YAML
+YAML:
 
 ``` yaml
 yaml: [a, 1]
@@ -148,7 +149,7 @@ Testing margins and copy buttons on small screens.
 txt <- "Not wrapped; check the copy button behavior."
 ```
 
-Wrapped in a `<section>` (e.g., `section > div > pre`).
+Wrapped in a `<section>` (for example, `section > div > pre`).
 
 ``` r
 
@@ -163,7 +164,7 @@ txt <- "Wrapped in section"
 > txt <- "Wrapped in blockquote; margins are preserved."
 > ```
 >
-> Continue…
+> Continue.
 
 - This list item includes enough text to test the width of the code
   block and check whether it matches the paragraph width.
@@ -194,7 +195,7 @@ txt <- "Wrapped in section"
 txt <- "Wrapped in details"
 ```
 
-### Crayon
+### Styled console output
 
 ``` r
 
@@ -237,7 +238,7 @@ Flush
 
 ## This section is unnumbered
 
-There should be no bug here.
+This section should appear without a number.
 
 ## Tabsets
 
@@ -253,9 +254,9 @@ Tab content.
 1 + 1
 ```
 
-The heading below should be “Cool”.
+The heading below should be “cool”.
 
-##### Cool
+##### cool
 
 More tab content.
 
@@ -273,9 +274,10 @@ More tab content.
 plot(1:42)
 ```
 
-![Scatter chart of values 1 to 42 against their indices 1 to 42. The 42
-points lie on an ascending
-diagonal.](rendering_files/figure-html/unnamed-chunk-8-1.png)
+![Scatter plot of values 1 through 42 against their indices, labeled
+Index on the horizontal axis and 1:42 on the vertical axis. All 42
+points lie on a rising diagonal, with each value equal to its
+index.](rendering_files/figure-html/unnamed-chunk-8-1.png)
 
 This tab should be active.
 
