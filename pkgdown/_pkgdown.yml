@@ -48,44 +48,46 @@ reference:
   - rogtemplate-package
 
 articles:
-- title: Dashboards
+- title: rOpenGov community
   desc: Explore rOpenGov package downloads and dashboard rendering.
-  navbar: Dashboards
+  navbar: rOpenGov
   contents:
   - articles/downloads
 
-- title: Precomputed articles
+- title: Rendering examples
   desc: >
-    Compare precomputed R Markdown and Quarto output.
-  navbar: Precomputed
+    Compare how **pkgdown** displays lists, code and output on pages of
+    different lengths.
   contents:
-  - starts_with("precompute")
+  - test/bullets
+  - test/code
+  - test/long-toc
+  - test/rendering
+  - test/short
 
-- title: Navigation examples
-  desc: >
-    Explore dropdown menus in the navigation bar.
-  navbar: Navigation
-  contents:
-  - starts_with("menu/")
-
-- title: Quarto examples
-  desc: >
-    Check how Quarto renders cross-references, citations, shortcodes and
-    **leaflet** maps.
+- title: Quarto features
   navbar: Quarto
+  desc: Explore callouts, diagrams and equations in **Quarto** articles.
   contents:
   - test-quarto
   - test/quarto-features
-  - test/leaflet
 
-- title: R Markdown feature tests
-  desc: >
-    Check code rendering, layouts, tables and HTML widgets in **pkgdown**.
+- title: Interactive content
+  navbar: Interactive
+  desc: Try interactive maps, tables and other HTML widgets.
   contents:
-  - test/rendering
-  - test/code
-  - test/bullets
-  - test/short
-  - test/long-toc
+  - test/leaflet
   - test/reactable
   - test/widgets
+
+- title: Navigation examples
+  navbar: Navigation
+  desc: Explore how the navigation bar groups articles in a dropdown menu.
+  contents:
+  - starts_with("menu/")
+
+- title: Precomputed articles
+  navbar: Precomputed
+  desc: Compare precomputed output from **R Markdown** and **Quarto**.
+  contents:
+  - starts_with("precompute")

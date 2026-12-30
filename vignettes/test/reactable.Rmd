@@ -1,5 +1,5 @@
 ---
-title: "reactable example"
+title: "Reactable example"
 description: >
   Check **reactable** widgets and table styling inside **pkgdown** articles.
 ---

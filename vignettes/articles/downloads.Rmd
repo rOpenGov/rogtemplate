@@ -1,5 +1,7 @@
 ---
 title: "Downloads of rOpenGov packages"
+resource_files:
+  - _download-data.R
 description: "Explore CRAN download trends for rOpenGov packages."
 ---
 
@@ -32,91 +34,22 @@ library(dplyr)
 library(tidyverse)
 library(rogtemplate)
 
-Sys.setenv("R_CRAN_WEB" = "https://cloud.r-project.org")
-
-# Search on CRAN.
-cran_all <- tools::CRAN_package_db() |>
-  as_tibble()
-
-# Match package URLs or bug report URLs.
-cranpaks <- cran_all |>
-  filter(
-    str_detect(tolower(URL), "ropengov") |
-      str_detect(tolower(BugReports), "ropengov")
-  ) |>
-  pull(Package)
-
-
-# Search by package name.
-crandb <- unique(cran_all$Package)
-
-repos <- tryCatch(
-  httr2::request("https://api.github.com/orgs/ropengov/repos") |>
-    httr2::req_url_query(per_page = 100) |>
-    httr2::req_timeout(15) |>
-    httr2::req_retry(max_tries = 3, retry_on_failure = TRUE) |>
-    httr2::req_perform() |>
-    httr2::resp_body_json(),
-  httr2_error = function(err) {
-    message(conditionMessage(err))
-    NULL
-  }
+download_language <- "en"
+source("_download-data.R", local = TRUE)
+stats <- download_prepare(
+  "https://raw.githubusercontent.com/ropengov/ropengov.r-universe.dev/main/packages.json",
+  "ropengov"
 )
-mypaks <- vapply(repos, `[[`, character(1), "name")
-
-# Packages on CRAN.
-mypaks <- c(mypaks[mypaks %in% crandb], cranpaks) |>
-  unique() |>
-  sort()
-
-# The fmi package on CRAN is not the rOpenGov package.
-mypaks <- mypaks[mypaks != "fmi"]
-
-dwn <- lapply(mypaks, cranlogs::cran_downloads, from = "2016-01-01")
-dwn <- dwn |>
-  bind_rows() |>
-  as_tibble()
-
-# First release date on CRAN.
-
-first_date_on_cran <- function(pkg) {
-  all <- pkgsearch::cran_package_history(pkg)
-
-  d <- all |>
-    select(`Date/Publication`) |>
-    slice_head(n = 1) |>
-    pull() |>
-    as.Date()
-
-  lv <- all |>
-    select(`Date/Publication`) |>
-    slice_tail(n = 1) |>
-    pull() |>
-    as.Date()
-
-  df <- tibble(package = pkg, date = d, lv = lv)
-  return(df)
-}
-
-fechas <- lapply(unique(dwn$package), first_date_on_cran) |>
-  bind_rows()
-
-fechas_cran <- fechas |>
-  select(package, d_cran = date)
-
-dwn <- dwn |>
-  left_join(fechas_cran) |>
-  filter(date >= d_cran) |>
-  select(-d_cran) |>
-  tidyr::replace_na(list(count = 0)) |>
-  filter(date < Sys.Date())
+dwn <- stats$daily
+fechas <- stats$dates
+report_date <- max(dwn$date) + 1
 
 # Group by month.
 library(lubridate)
 
 
 dwn_m <- dwn |>
-  mutate(m = lubridate::ceiling_date(dwn$date, "month") - 1) |>
+  mutate(m = lubridate::floor_date(date, "month")) |>
   group_by(package, m) |>
   summarise(downloads = sum(count))
 
@@ -132,7 +65,13 @@ fact <- dwn_m |>
 dwn_m$package <- factor(dwn_m$package, levels = unique(fact))
 ```
 
-`r if (is.null(repos)) "GitHub was unavailable during this update. The list includes only packages that mention rOpenGov in their CRAN metadata and may be incomplete."`
+Data cover 2016 through `r format(report_date - 1, "%Y-%m-%d")`.
+Active and archived packages are included; the current month may be incomplete.
+
+`r if (length(stats$unpublished)) paste("No CRAN releases detected:", paste(stats$unpublished, collapse = ", "))`
+
+`r paste(download_state$notes, collapse = "; ")`
+
 
 ### Monthly downloads
 
@@ -180,11 +119,11 @@ ggplot(dwn_m, aes(x = m)) +
 #|   allowing patterns within packages to be compared.
 
 # Exclude the current week.
-thisw <- lubridate::ceiling_date(Sys.Date(), "week")
+thisw <- lubridate::floor_date(report_date, "week", week_start = 1)
 
 dwn_w <- dwn |>
-  filter(date >= (Sys.Date() - years(1))) |>
-  mutate(m = lubridate::ceiling_date(date, "week")) |>
+  filter(date >= (report_date %m-% years(1))) |>
+  mutate(m = lubridate::floor_date(date, "week", week_start = 1)) |>
   filter(m < thisw) |>
   group_by(package, m) |>
   summarise(downloads = sum(count))
@@ -224,23 +163,23 @@ library(reactable)
 library(htmltools)
 
 lastyear <- dwn |>
-  filter(date >= (Sys.Date() - 365)) |>
+  filter(date >= (report_date %m-% years(1))) |>
   group_by(package) |>
   summarise(last_year = sum(count, na.rm = TRUE))
 
 
 lastmonth <- dwn |>
-  filter(date >= (Sys.Date() - months(1))) |>
+  filter(date >= (report_date %m-% months(1))) |>
   group_by(package) |>
   summarise(last_month = sum(count, na.rm = TRUE))
 
 lastweek <- dwn |>
-  filter(date >= (Sys.Date() - 7)) |>
+  filter(date >= (report_date - 7)) |>
   group_by(package) |>
   summarise(last_week = sum(count, na.rm = TRUE))
 
 last_day <- dwn |>
-  filter(date == max(dwn$date, na.rm = TRUE) - 1) |>
+  filter(date == report_date - 1) |>
   select(package, last_day = count)
 
 avg_daily <- dwn |>
@@ -264,7 +203,7 @@ end <-
 
 names(end) <- c(
   "package",
-  "On CRAN", "Latest CRAN version",
+  "First CRAN release date", "Latest CRAN release date", "CRAN status",
   "Daily average", "Last day",
   "Last week", "Last month", "Last year"
 )
@@ -321,54 +260,20 @@ reactable(
 
 ## On Posit Package Manager
 
-Downloads and package metadata for [rOpenGov](https://ropengov.org/) packages
+Package metadata for [rOpenGov](https://ropengov.org/) packages
 from [**Posit Package Manager**](https://packagemanager.posit.co/client/#/).
+
+Posit download counts are not shown because the metadata endpoint does not
+provide a verified reporting period. The table retains metadata for packages
+currently active on CRAN.
 
 ```{r}
 #| label: data-posit
 #| echo: false
-res <- lapply(mypaks, function(x) {
-  tmp <- tempfile(fileext = ".json")
-  api_res <- suppressWarnings(try(download.file(
-    paste0("https://packagemanager.posit.co/__api__/repos/1/packages/", x),
-    tmp,
-    mode = "wb",
-    quiet = TRUE
-  ), silent = TRUE))
-
-  if (inherits(api_res, "try-error")) {
-    return(NULL)
-  }
-
-  info <- jsonlite::read_json(tmp)
-
-  df_init <- as_tibble(
-    info[c("name", "date_publication", "package_size", "version")]
-  )
-
-
-  df_prep <- df_init |>
-    mutate(
-      date_in_cran = as.Date(date_publication),
-      psize = paste(round(package_size / (1024^2), 2), "MB"),
-      mdown = as.integer(info$downloads)
-    ) |>
-    select(
-      package = name,
-      lvers = version,
-      date_in_cran, psize, mdown
-    )
-
-
-  df_prep
-})
-
-res_all <- bind_rows(res) |>
-  arrange(desc(mdown))
+res_all <- download_posit(stats$active)
 
 names(res_all) <- c(
-  "package", "Latest version", "Version on CRAN", "Package size",
-  "Downloads (last month)"
+  "package", "Latest version", "Publication date", "Package size"
 )
 
 reactable(
@@ -403,8 +308,9 @@ reactable(
       align = "left",
       sticky = "left",
       rowHeader = TRUE
-    ),
-    "Downloads (Last month)" = colDef(format = colFormat(separators = TRUE))
+    )
   )
 )
 ```
+
+`r paste(download_state$notes, collapse = "; ")`

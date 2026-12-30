@@ -1,5 +1,6 @@
 # rogtemplate 0.0.2.9100
 
+- The downloads article now follows the rOpenGov package inventory, includes affiliated and archived packages and uses calendar-safe reporting periods. Remote data are cached with explicit fallback notices, and the Posit table displays verified package metadata instead of unverified download counts.
 - Text links, Tango syntax colors and dark captions now meet accessible contrast targets. Inline links stay underlined, keyboard focus is visible and **diffviewer** text is readable in both modes. Footer backgrounds span the viewport without page overflow at intermediate widths (#24).
 - Code blocks now keep long lines within their containers and preserve linked syntax colors. Callout animations respect reduced motion preferences, and narrow mobile layouts keep navigation controls on one row without sidebar or footer overflow (#24).
 - Added rOpenGov color palette functions, including `rog_orange_pal()`.

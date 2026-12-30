@@ -27,7 +27,7 @@ penguins |>                                      # <1>
   )                                              # <2>
 ```
 
-1.  Start with `penguins`.
+1.  Take `penguins`.
 2.  Add new columns for the bill ratio and bill area.
 
 ## Code filename
@@ -39,6 +39,9 @@ plt.show()
 ```
 
 ## Callout blocks
+
+These examples use hand-written HTML to check the template styles. They do not
+rely on **Quarto** converting native callout syntax.
 
 ```{=html}
 <div class="callout callout-style-default callout-note callout-titled">
@@ -65,8 +68,7 @@ Callout types include `note`, `tip`, `warning`, `caution` and `important`.
 <div class="callout-body-container callout-body">
 ```
 
-Callouts provide a simple way to draw attention to content, such as this
-warning.
+Callouts draw attention to important information, as in this warning.
 
 ```{=html}
 </div>
@@ -82,8 +84,8 @@ warning.
 <div class="callout-body-container callout-body">
 ```
 
-The callout type provides the expected heading, such as Note, Warning,
-Important, Tip or Caution.
+The HTML heading matches the callout type: Note, Warning, Important, Tip or
+Caution.
 
 ```{=html}
 </div>
@@ -99,8 +101,7 @@ Important, Tip or Caution.
 <div class="callout-body-container callout-body">
 ```
 
-This is an example of a callout with a title. Providing a callout heading is
-optional.
+This HTML callout uses a custom heading. A callout can also omit the heading.
 
 ```{=html}
 </div>
@@ -184,21 +185,21 @@ diffviewer::visual_diff(path1, path2)
 
 ## Lists
 
--   Item 2
+-   Item 2.
 
-    Continued (indent 4 spaces)
+    This continuation is indented by four spaces.
 
 Another example.
 
-1.  Ordered list
+1.  Ordered list.
 
-2.  Item 2
+2.  Item 2.
 
     ``` python
     print("Hello, World!")
     ```
 
-    A.  Sub-sub-item 1
+    A.  Sub-sub-item 1.
 
 A task list.
 
@@ -209,7 +210,7 @@ A definition.
 
 Term
 
-:   Definition
+:   Definition.
 
 ## Footnotes
 
@@ -217,7 +218,7 @@ Here is a footnote reference[^1] and another.[^2]
 
 [^1]: Here is the footnote.
 
-[^2]: Here's one with multiple blocks.
+[^2]: Here is one with multiple blocks.
 
     Subsequent paragraphs are indented to show that they belong to the previous
     footnote.
@@ -226,14 +227,14 @@ Here is a footnote reference[^1] and another.[^2]
     { some.code }
     ```
 
-    The whole paragraph can be indented or just the first line. In this way,
+    You can indent the whole paragraph or just the first line. In this way,
     multi-paragraph footnotes work like multi-paragraph list items.
 
 This paragraph is not part of the footnote because it is not indented.
 
-Here is another numbered footnote.[^3]
+Here is another footnote reference.[^3]
 
-[^3]: This footnote uses a separate definition.
+[^3]: This footnote uses an identifier and places its text below the reference.
 
 ## Equations
 
@@ -245,7 +246,7 @@ $$E = mc^{2}$$
 
 ## Other blocks
 
-| Line Block
+| Line block
 |   Spaces and newlines
 |   are preserved
 
@@ -261,7 +262,7 @@ Em dash: ---
 
 ## Shortcodes
 
-The subtitle of this document is as follows: {{< meta subtitle >}}
+The subtitle of this document is: {{< meta subtitle >}}
 
 {{< placeholder 400 200 >}}
 
@@ -276,7 +277,9 @@ Here we define a plot.
 #| echo: false
 #| label: a-cell
 #| fig-alt: >
-#|   Scatter chart of values 1 to 3 against their indices 1 to 3. The three points lie on an ascending diagonal.
+#|   Scatter plot of values 1 through 3 against their indices, labeled
+#|   Index on the horizontal axis and c(1, 2, 3) on the vertical axis. The
+#|   three points lie on a rising diagonal, with each value equal to its index.
 
 plot(c(1, 2, 3))
 ```
@@ -314,7 +317,7 @@ Cute puppies (@fig-pitbull and @fig-shar-pei) and a placeholder
 ::: {#fig-cern}
 {{< video https://www.youtube.com/embed/wo9vZccmqwc >}}
 
-The video title is *CERN: The Journey of Discovery*.
+The video is titled "CERN: The Journey of Discovery."
 :::
 
 See @fig-cern.
