@@ -2,11 +2,13 @@
 
 ## rogtemplate 0.0.2.9100
 
-- The downloads article now follows the rOpenGov package inventory,
-  includes affiliated and archived packages and uses calendar-safe
-  reporting periods. Remote data are cached with explicit fallback
-  notices, and the Posit table displays verified package metadata
-  instead of unverified download counts.
+- The downloads article now follows the rOpenGov package inventory and
+  separates active-package statistics from archived-package history.
+  Reporting periods are calendar-safe, include a reporting lag and
+  exclude archived packages from the main totals and check badges.
+  Remote data are cached with explicit fallback notices, and the Posit
+  table displays verified package metadata instead of unverified
+  download counts.
 - Text links, Tango syntax colors and dark captions now meet accessible
   contrast targets. Inline links stay underlined, keyboard focus is
   visible and **diffviewer** text is readable in both modes. Footer
